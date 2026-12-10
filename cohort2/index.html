@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>Claude Cohort — Builders Day Club</title>
-<meta name="description" content="A 30-day, in-person Claude cohort for working professionals and founders in India. 8 hands-on sessions, one real AI build, demoed live on Day 30.">
+<title>Claude Cohort 2 — Builders Day Club</title>
+<meta name="description" content="Claude Cohort 2: a live online cohort by Builders Day Club. 10 sessions, from AI basics to Claude Code, ads and content, ending with your project on Showcase Day. ₹30,000.">
 <!-- Unlisted page: keep it out of search engines -->
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0A0A0B">
-<meta property="og:title" content="Claude Cohort — Builders Day Club">
-<meta property="og:description" content="Your next hire is Claude. 30 days, 8 in-person sessions, one real AI build.">
+<meta property="og:title" content="Claude Cohort 2 — Builders Day Club">
+<meta property="og:description" content="Your next hire is Claude. 10 live online sessions, 8 real builds, one Showcase Day.">
 <meta property="og:image" content="/assets/logo.jpg">
 <link rel="icon" href="/assets/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -452,6 +452,141 @@
   .cursor-ring.hover { width: 54px; height: 54px; margin: -27px 0 0 -27px; background: rgba(124,58,237,0.14); border-color: var(--purple-2); }
   .cursor-ring.down { width: 24px; height: 24px; margin: -12px 0 0 -12px; }
 
+  /* ═════ COHORT 02 ADDITIONS ═════ */
+  [hidden] { display: none !important; }
+
+  /* Announcement bar */
+  .announce { background: var(--yellow); color: var(--bg); font-size: 13.5px; position: relative; z-index: 101; }
+  .announce .wrap { min-height: 42px; display: flex; align-items: center; justify-content: center; gap: 14px; padding-top: 7px; padding-bottom: 7px; text-align: center; flex-wrap: wrap; }
+  .announce .pixel { color: var(--bg); font-size: 8px; background: rgba(10,10,11,0.1); padding: 5px 8px; border-radius: 6px; }
+  .announce p { font-weight: 500; }
+  .announce a { font-weight: 800; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+
+  /* Hero pills + partner pill */
+  .hero-pills { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 24px; }
+  .hero-pills .presented { margin-bottom: 0; }
+  .partner-pill { display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px 6px 6px; border: 1px solid rgba(217,119,87,0.55); border-radius: 999px; background: rgba(217,119,87,0.1); font-size: 13px; color: var(--muted); transition: border-color .2s, background .2s; }
+  .partner-pill:hover { border-color: var(--claude); background: rgba(217,119,87,0.18); }
+  .partner-pill b { color: var(--text); font-weight: 600; }
+  .pp-logo { width: 28px; height: 28px; border-radius: 7px; background: var(--surface-3); display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; }
+  .pp-logo svg { width: 18px; height: 18px; }
+  .pp-logo img { width: 100%; height: 100%; object-fit: contain; }
+
+  /* Partner strip */
+  .partner { padding: 40px 0 48px; }
+  .partner-card { display: grid; grid-template-columns: auto 1fr; gap: 26px; align-items: center; padding: 26px 30px; border-radius: var(--r); border: 1px solid rgba(217,119,87,0.45); background: linear-gradient(120deg, rgba(217,119,87,0.13), var(--surface) 60%); box-shadow: 8px 8px 0 rgba(217,119,87,0.25); }
+  .partner-logo { width: 88px; height: 88px; border-radius: 20px; background: var(--surface-3); border: 1px solid var(--border-light); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .partner-logo svg { width: 50px; height: 50px; }
+  .partner-logo img { max-width: 76px; max-height: 76px; object-fit: contain; }
+  .partner-card .pixel { color: var(--claude); display: block; margin-bottom: 10px; font-size: 8px; }
+  .partner-card h2 { font-family: var(--font-display); font-size: clamp(1.35rem, 1.1rem + 1vw, 1.95rem); margin-bottom: 8px; }
+  .partner-card h2 em { color: var(--claude); }
+  .partner-card p { color: var(--muted); font-size: 15px; max-width: 700px; }
+
+  /* Tool tiles drawn with plain icons */
+  .ltile.gen .lg { color: var(--yellow); }
+
+  /* How it works */
+  .how { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 44px; }
+  .how-step { position: relative; padding: 24px 22px; border: 1px solid var(--border); border-radius: var(--r); background: var(--surface); }
+  .how-step .n { display: inline-block; font-family: var(--font-pixel); font-size: 10px; color: var(--bg); background: var(--yellow); padding: 7px 8px; border-radius: 7px; margin-bottom: 18px; box-shadow: 3px 3px 0 var(--purple); }
+  .how-step h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
+  .how-step p { font-size: 14px; color: var(--muted); line-height: 1.6; }
+  .how-step:not(:last-child)::after { content: '→'; position: absolute; right: -14px; top: 50%; transform: translateY(-50%); color: var(--purple-2); font-weight: 800; font-size: 18px; z-index: 1; }
+
+  .alt .layer:not(.last), .alt .get { background: var(--bg); }
+
+  /* Session details */
+  .s-title small { display: block; font-size: 12.5px; color: var(--muted); font-weight: 500; margin-top: 3px; }
+  .s-list { list-style: none; display: grid; gap: 7px; }
+  .s-list li { font-size: 14px; color: var(--muted); line-height: 1.55; padding-left: 18px; position: relative; }
+  .s-list li::before { content: ''; position: absolute; left: 2px; top: 8px; width: 6px; height: 6px; background: var(--purple-2); }
+
+  /* On your own vs the cohort */
+  .vs { margin-top: 40px; border: 1px solid var(--border); border-radius: var(--r); overflow: hidden; background: var(--surface); }
+  .vs-row { display: grid; grid-template-columns: 0.6fr 1fr 1fr; }
+  .vs-row > span { padding: 16px 20px; font-size: 14.5px; border-top: 1px solid var(--border); line-height: 1.5; }
+  .vs-row:first-child > span { border-top: none; }
+  .vs-row > span:first-child { color: var(--faint); font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; display: flex; align-items: center; }
+  .vs-row > span:nth-child(2) { color: var(--muted); }
+  .vs-row > span:nth-child(3) { color: var(--text); font-weight: 600; background: rgba(91,33,230,0.12); border-left: 1px solid rgba(124,58,237,0.45); }
+  .vs-row > span:nth-child(2)::before { content: '✕'; color: #f87171; font-weight: 800; margin-right: 10px; }
+  .vs-row > span:nth-child(3)::before { content: '✓'; color: var(--yellow); font-weight: 800; margin-right: 10px; }
+  .vs-head > span { font-size: 12px !important; font-weight: 800 !important; letter-spacing: .08em; text-transform: uppercase; background: var(--surface-2); color: var(--muted) !important; }
+  .vs-head > span:nth-child(3) { color: var(--yellow) !important; background: rgba(91,33,230,0.3) !important; }
+  .vs-head > span::before { content: none !important; }
+
+  /* Mid-page call to action */
+  .cta-band { margin-top: 36px; display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; padding: 22px 26px; border-radius: var(--r); background: var(--purple); box-shadow: 8px 8px 0 var(--yellow); }
+  .cta-band .pixel { display: block; margin-bottom: 6px; }
+  .cta-band p { font-size: clamp(1.05rem, 1rem + 0.4vw, 1.3rem); font-weight: 600; }
+  .cta-band .btn-yellow { box-shadow: 4px 4px 0 var(--bg); }
+
+  /* Mentor numbers */
+  .m-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin: 22px 0 4px; max-width: 620px; }
+  .m-stats div { border: 1px solid var(--border); background: var(--surface); border-radius: 12px; padding: 12px; }
+  .m-stats b { display: block; font-family: var(--font-pixel); font-size: 13px; color: var(--yellow); font-weight: 400; margin-bottom: 8px; }
+  .m-stats span { font-size: 11.5px; color: var(--muted); line-height: 1.4; display: block; }
+
+  /* Pricing: pay link */
+  .pay-direct { display: block; text-align: center; margin-top: 14px; font-size: 13px; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+  .pay-direct:hover { color: var(--yellow); }
+
+  /* Reserve-seat form: steps, chips, consent */
+  .rs-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin-bottom: 22px; }
+  .rs-steps span { font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--faint); padding-top: 10px; border-top: 3px solid var(--border-light); transition: color .2s, border-color .2s; }
+  .rs-steps span.on { color: var(--yellow); border-color: var(--yellow); }
+  .rs-steps span.done { color: var(--muted); border-color: var(--purple-2); }
+  .rs-step { border: none; padding: 0; margin: 0; min-width: 0; }
+  .rs-step legend { font-family: var(--font-display); font-size: 20px; font-weight: 700; margin-bottom: 14px; padding: 0; }
+  .rs-field label .rs-hint { color: var(--faint); font-weight: 500; text-transform: none; letter-spacing: 0; margin-left: 4px; }
+  .rs-chips { display: flex; flex-wrap: wrap; gap: 6px; border-radius: 12px; }
+  .rs-chips.bad { outline: 1px solid #f87171; outline-offset: 5px; }
+  .rs-field .rs-chips label { position: relative; cursor: pointer; text-transform: none; letter-spacing: 0; font-size: 13px; font-weight: 600; }
+  .rs-chips input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .rs-field .rs-chips label span { display: inline-block; padding: 8px 12px; border: 1px solid var(--border-light); border-radius: 999px; background: var(--bg); color: var(--muted); transition: background .15s, color .15s, border-color .15s; }
+  .rs-field .rs-chips label:hover span { border-color: var(--yellow); color: var(--text); }
+  .rs-field .rs-chips input:checked + span { background: var(--yellow); color: var(--bg); border-color: var(--yellow); }
+  .rs-field .rs-chips input:focus-visible + span { outline: 2px solid var(--yellow); outline-offset: 2px; }
+  .rs-consent { grid-column: 1 / -1; display: flex; gap: 10px; align-items: flex-start; font-size: 13px; color: var(--muted); line-height: 1.5; cursor: pointer; margin-top: 4px; }
+  .rs-consent input { width: 18px; height: 18px; margin-top: 1px; accent-color: var(--yellow); flex-shrink: 0; }
+  .rs-consent input.bad { outline: 2px solid #f87171; outline-offset: 2px; }
+  .rs-nav { display: flex; gap: 10px; margin-top: 18px; }
+  .rs-nav .btn { flex: 1; }
+  .rs-nav .btn-ghost { flex: 0 0 auto; }
+  .rs-nav .rs-submit { margin-top: 0; }
+  .rs-done .btn { width: 100%; }
+  .rs-done .rs-note { font-size: 12.5px; color: var(--faint); margin: 10px 0 16px; }
+
+  @media (max-width: 1080px) {
+    .how { grid-template-columns: 1fr 1fr; }
+    .how-step::after { display: none; }
+    .m-stats { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 640px) {
+    .announce { font-size: 12.5px; }
+    .announce .wrap { gap: 4px 10px; }
+    .announce .pixel { display: none; }
+    .announce .ann-more { display: none; }
+    .partner { padding: 28px 0 34px; }
+    .partner-card { grid-template-columns: 1fr; padding: 22px; gap: 16px; box-shadow: 6px 6px 0 rgba(217,119,87,0.25); }
+    .partner-logo { width: 64px; height: 64px; border-radius: 16px; }
+    .partner-logo svg { width: 36px; height: 36px; }
+    .how { grid-template-columns: 1fr; gap: 10px; }
+    .how-step { padding: 20px; }
+    .vs-row { grid-template-columns: 1fr 1fr; border-top: 1px solid var(--border); }
+    .vs-row:first-child { border-top: none; }
+    .vs-row > span { border-top: none; padding: 10px 14px 14px; font-size: 13.5px; }
+    .vs-row > span:first-child { grid-column: 1 / -1; padding: 14px 14px 0; }
+    .vs-head > span:first-child { display: none; }
+    .vs-head > span { padding: 12px 14px !important; }
+    .vs-row > span:nth-child(2)::before, .vs-row > span:nth-child(3)::before { margin-right: 6px; }
+    .cta-band { padding: 20px; box-shadow: 6px 6px 0 var(--yellow); }
+    .cta-band .btn { width: 100%; }
+    .rs-steps span { font-size: 10px; }
+    .rs-nav .btn { padding: 0 16px; }
+  }
+
   /* ═════ RESPONSIVE ═════ */
   @media (max-width: 1080px) {
     .lanes { grid-template-columns: repeat(2, 1fr); }
@@ -541,16 +676,25 @@
 </head>
 <body>
 
+<!-- ═══════════ ANNOUNCEMENT ═══════════ -->
+<div class="announce">
+  <div class="wrap">
+    <span class="pixel">cohort 02</span>
+    <p><b>Enrolments open</b> · live online · <span data-start></span><span class="ann-more">10 sessions, from zero to Showcase Day</span></p>
+    <a class="js-enroll" href="#pricing">Reserve your seat →</a>
+  </div>
+</div>
+
 <!-- ═══════════ TOP BAR ═══════════ -->
 <header class="topbar">
   <div class="wrap">
     <a href="#top" class="brand" aria-label="Back to top">
       <img src="/assets/logo.jpg" alt="Builders Day Club logo">
-      <span class="brand-text"><strong>Builders Day Club</strong><span class="pixel" data-cohort-name>claude cohort</span></span>
+      <span class="brand-text"><strong>Builders Day Club</strong><span class="pixel" data-cohort-name>claude cohort 2</span></span>
     </a>
     <nav class="topnav" aria-label="Page sections">
-      <a class="link hot" href="#schedule">Schedule</a>
-      <a class="link" href="#included">What's included</a>
+      <a class="link hot" href="#schedule">Curriculum</a>
+      <a class="link" href="#builds">What you build</a>
       <a class="link" href="#pricing">Pricing</a>
       <a class="link" href="#faq">FAQ</a>
       <a class="btn btn-yellow btn-sm js-enroll" href="#pricing">Reserve seat</a>
@@ -564,34 +708,40 @@
 <section class="hero">
   <div class="wrap">
     <div>
-      <div class="presented">
-        <img src="/assets/logo.jpg" alt="">
-        <span>A <b>Builders Day Club</b> cohort · in person</span>
+      <div class="hero-pills">
+        <div class="presented">
+          <img src="/assets/logo.jpg" alt="">
+          <span>A <b>Builders Day Club</b> cohort · <b>live online</b></span>
+        </div>
+        <a class="partner-pill" href="#partner">
+          <span class="pp-logo" data-partner-logo></span>
+          <span><b>Claude Startups</b> program partner</span>
+        </a>
       </div>
       <h1>Your next hire<br>is <em>Claude.</em></h1>
-      <p class="lead">30 days. 8 hands-on sessions in a room full of builders. Walk in with one real problem from your work, walk out with a working AI system that solves it, <b>demoed live on Day 30</b>.</p>
+      <p class="lead">Cohort 02, live and online. 10 sessions take you from "what even is an LLM?" to Claude doing real work for you: a brand Project, your own Skills, connected apps, a live website, ads that report on themselves and a content system. <b>Then you present your project on Showcase Day.</b></p>
       <div class="price-row">
-        <s>₹70,000</s>
-        <span class="now">₹50,000</span>
+        <s>₹40,000</s>
+        <span class="now">₹30,000</span>
         <span class="per">per person</span>
-        <span class="save">save ₹20k</span>
+        <span class="save">save ₹10k</span>
       </div>
       <div class="hero-ctas">
         <a class="btn btn-yellow js-enroll" href="#pricing">Reserve your seat →</a>
-        <a class="btn btn-ghost" href="#schedule">See the 30-day schedule</a>
+        <a class="btn btn-ghost" href="#schedule">See all 10 sessions</a>
       </div>
       <div class="facts">
-        <div class="fact"><b>30</b>days</div>
-        <div class="fact"><b>8</b>live sessions</div>
-        <div class="fact"><b>offline</b>in person</div>
-        <div class="fact"><b>1</b>real build</div>
+        <div class="fact"><b>10</b>live sessions</div>
+        <div class="fact"><b>online</b>join from anywhere</div>
+        <div class="fact"><b>0</b>coding needed</div>
+        <div class="fact"><b>1</b>showcase day</div>
       </div>
     </div>
 
     <div class="stage" aria-hidden="true">
       <div class="sticker"><img src="/assets/logo.jpg" alt=""></div>
       <div class="win win-main">
-        <div class="win-bar"><i></i><i></i><i></i><span class="pixel">cohort.exe</span></div>
+        <div class="win-bar"><i></i><i></i><i></i><span class="pixel">cohort_02.exe</span></div>
         <img src="https://images.unsplash.com/photo-1578992176613-3768c7f5163b?w=1100&q=78&auto=format&fit=crop" alt="">
       </div>
       <div class="win win-small">
@@ -599,8 +749,22 @@
         <img src="https://images.unsplash.com/photo-1696834137451-f52f471a58bc?w=700&q=78&auto=format&fit=crop" alt="">
       </div>
       <div class="chip-float">
-        <span class="pixel">session 04</span>
-        <p>Ship a real tool with Claude Code. You won't write a line.</p>
+        <span class="pixel">session 06</span>
+        <p>Put a real website live with Claude Code. You won't write a line.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ CLAUDE STARTUPS PARTNER ═══════════ -->
+<section class="partner" id="partner">
+  <div class="wrap">
+    <div class="partner-card reveal">
+      <div class="partner-logo" data-partner-logo></div>
+      <div>
+        <span class="pixel">// program partner</span>
+        <h2>Builders Day Club is a <em>Claude Startups</em> program partner.</h2>
+        <p>Claude Startups is Anthropic's program for founders building companies on Claude. This cohort is built on Claude from Session 1 to Showcase Day, taught the way founders and teams use it every day.</p>
       </div>
     </div>
   </div>
@@ -608,7 +772,7 @@
 
 <!-- ═══════════ TOOLS ═══════════ -->
 <div class="tools" aria-label="Tools covered in the cohort">
-  <p class="tools-label pixel">// claude at the core. 20+ tools around it.</p>
+  <p class="tools-label pixel">// claude at the core. the tools you already use around it.</p>
   <div class="wrap"><div class="core-row" id="coreRow"></div></div>
   <div class="marquee"><div class="track" id="toolsTrack"></div></div>
 </div>
@@ -618,7 +782,7 @@
   <div class="wrap">
     <span class="pixel tag reveal">// the gap</span>
     <h2 class="h2 reveal">Everyone has Claude open in a tab.<br>Almost no one has it <em>on the team.</em></h2>
-    <p class="lead reveal">Most professionals use Claude like a smarter search bar: ask, copy, paste, repeat. Meanwhile it can build software, run work on a schedule, live inside Excel and PowerPoint, and hand jobs between agents. <b>The gap isn't access. It's knowing how to set it up.</b></p>
+    <p class="lead reveal">Most people use Claude like a smarter search bar: ask, copy, paste, repeat. Meanwhile it can browse the web for you, work inside your apps, build and ship a website, make and run your ads, and write in your voice. <b>The gap isn't access. It's knowing how to set it up.</b></p>
     <div class="compare">
       <div class="cmp old reveal">
         <span class="pixel">// today</span>
@@ -626,22 +790,22 @@
         <ul>
           <li>You prompt, copy, paste, repeat</li>
           <li>Every chat starts from zero</li>
-          <li>Smart-sounding answers, not your numbers</li>
+          <li>Generic answers that don't know your brand</li>
           <li>The work still lands on your desk</li>
         </ul>
       </div>
       <div class="cmp new reveal">
-        <span class="pixel">// day 30</span>
+        <span class="pixel">// showcase day</span>
         <h3>Claude as your team</h3>
         <ul>
-          <li>Knows your business through Projects and your own data</li>
+          <li>Knows your brand through Projects and Skills</li>
           <li>Runs recurring work on a schedule with Cowork</li>
-          <li>Ships real tools with Claude Code, no coding from you</li>
-          <li>Splits big jobs across a team of agents</li>
+          <li>Ships a live website with Claude Code, no coding from you</li>
+          <li>Makes, launches and reports on your ads, and writes content in your voice</li>
         </ul>
       </div>
     </div>
-    <p class="bigline reveal">By Day 30, Claude isn't something you open. It's something that works for you.</p>
+    <p class="bigline reveal">By Showcase Day, Claude isn't something you open. It's something that works for you.</p>
   </div>
 </section>
 
@@ -650,117 +814,153 @@
   <div class="wrap">
     <span class="pixel tag reveal">// who it's for</span>
     <h2 class="h2 reveal">Built for people who <em>run things.</em></h2>
-    <p class="lead reveal">Marketing, finance, sales or tech: in Session 1 you pick one real bottleneck from your job, and everything after goes into fixing it. Founders, pick the one eating the most hours.</p>
+    <p class="lead reveal">Founder, marketer, creator or working professional: you practise on a sample brand in the session, then do the same on your own brand or work as homework. What you build is yours to keep using.</p>
     <div class="lanes">
       <div class="lane reveal">
-        <div class="lane-top"><span class="pixel">marketing</span><span class="lane-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8v18l-18-8z"/><path d="M7 13v5a2 2 0 0 0 4 0v-3"/></svg></span></div>
-        <blockquote>"I rebuild the same campaign assets from scratch every single week."</blockquote>
-        <div class="builds">you'll build<b>A campaign engine that turns one brief into a week of content</b></div>
+        <div class="lane-top"><span class="pixel">d2c founders</span><span class="lane-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span></div>
+        <blockquote>"I'm the founder, the marketer and the ad manager, all before lunch."</blockquote>
+        <div class="builds">you'll build<b>A brand Project, a live landing page and ads that report on themselves</b></div>
       </div>
       <div class="lane reveal">
-        <div class="lane-top"><span class="pixel">finance</span><span class="lane-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg></span></div>
-        <blockquote>"Our forecasts live in five spreadsheets and my head."</blockquote>
-        <div class="builds">you'll build<b>A forecasting co-pilot that runs on real numbers</b></div>
+        <div class="lane-top"><span class="pixel">marketers &amp; agencies</span><span class="lane-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l18-8v18l-18-8z"/><path d="M7 13v5a2 2 0 0 0 4 0v-3"/></svg></span></div>
+        <blockquote>"Every client wants more creatives and more reports, every single week."</blockquote>
+        <div class="builds">you'll build<b>An ad engine: variations in 4 sizes, launched on Meta and Google, reported automatically</b></div>
       </div>
       <div class="lane reveal">
-        <div class="lane-top"><span class="pixel">sales</span><span class="lane-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg></span></div>
-        <blockquote>"Leads go cold while we're busy updating the CRM."</blockquote>
-        <div class="builds">you'll build<b>A pipeline accelerator that never lets a lead go cold</b></div>
+        <div class="lane-top"><span class="pixel">creators</span><span class="lane-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></span></div>
+        <blockquote>"I know I should post every day. I just can't find the hours."</blockquote>
+        <div class="builds">you'll build<b>A Claude content team: ideas, scripts, captions and a skill that writes in your voice</b></div>
       </div>
       <div class="lane reveal">
-        <div class="lane-top"><span class="pixel">tech</span><span class="lane-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="8 6 2 12 8 18"/><polyline points="16 6 22 12 16 18"/></svg></span></div>
-        <blockquote>"The team keeps asking for internal tools we never get to."</blockquote>
-        <div class="builds">you'll build<b>The internal tool your team keeps asking for</b></div>
+        <div class="lane-top"><span class="pixel">professionals</span><span class="lane-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></span></div>
+        <blockquote>"Half my week is copy-paste work between the same five apps."</blockquote>
+        <div class="builds">you'll build<b>Connected apps, your own Skills and tasks that run on a schedule</b></div>
       </div>
     </div>
     <p class="swipe-hint">Swipe to see all four →</p>
-    <p class="not-for reveal"><b>Not for</b> students, and not a "50 prompts" class. The basics wrap up by Session 3. Everything after that is advanced.</p>
+    <p class="not-for reveal"><b>No coding needed.</b> And it's not a "50 prompts" class: every session ends with something you've built. The basics wrap up by Session 3. Everything after that is hands-on building.</p>
   </div>
 </section>
 
-<!-- ═══════════ ONE BUILD, EIGHT LAYERS ═══════════ -->
+<!-- ═══════════ HOW IT WORKS ═══════════ -->
 <section>
   <div class="wrap">
-    <span class="pixel tag reveal">// one project, eight layers</span>
-    <h2 class="h2 reveal">One real project.<br><em>Eight layers.</em> Zero toy exercises.</h2>
-    <p class="lead reveal">Every session stacks a working layer onto the same build. By Demo Day you're presenting a system you'll actually use on Monday morning.</p>
+    <span class="pixel tag reveal">// how it works</span>
+    <h2 class="h2 reveal">Learn it live.<br><em>Build it the same day.</em></h2>
+    <p class="lead reveal">Every session runs the same loop, so you never leave with just notes.</p>
+    <ol class="how">
+      <li class="how-step reveal"><span class="n">01</span><h3>Learn live</h3><p>Short, plain-English lessons with real examples. No jargon, no code.</p></li>
+      <li class="how-step reveal"><span class="n">02</span><h3>Build in the session</h3><p>Hands-on time in every session: on a sample brand first, then on yours.</p></li>
+      <li class="how-step reveal"><span class="n">03</span><h3>Finish with AI</h3><p>Each session ends with a copy-paste prompt kit, so Claude helps you do the homework.</p></li>
+      <li class="how-step reveal"><span class="n">04</span><h3>Show it</h3><p>Session 10 is Showcase Day: submit the project we set and present it live.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ═══════════ EIGHT BUILDS, ONE SHOWCASE ═══════════ -->
+<section class="alt" id="builds">
+  <div class="wrap">
+    <span class="pixel tag reveal">// eight builds, one showcase</span>
+    <h2 class="h2 reveal">Eight real builds.<br><em>One showcase.</em> Zero toy exercises.</h2>
+    <p class="lead reveal">Every session ends with something that works. On Showcase Day you submit the final project we set, built with everything from Sessions 1 to 9.</p>
     <div class="build-grid">
       <div class="build-img reveal">
         <img src="https://images.unsplash.com/photo-1734120113509-f2813e863650?w=900&q=78&auto=format&fit=crop" alt="A professional building on a laptop" loading="lazy">
-        <div class="cap"><b>Your build, layer by layer</b>Reviewed in every session. Presented on Demo Day.</div>
+        <div class="cap"><b>Your builds, session by session</b>Built in the session. Presented on Showcase Day.</div>
       </div>
       <ol class="layers">
-        <li class="layer reveal"><span class="n">01</span><p>Problem brief + success metric<small>Locked on Day 1, so every hour counts</small></p></li>
-        <li class="layer reveal"><span class="n">02</span><p>Your AI advisory board<small>Expert personas that pressure-test decisions</small></p></li>
-        <li class="layer reveal"><span class="n">03</span><p>Knowledge base, first tool &amp; reports<small>Projects, Artifacts, Skills, Excel, PowerPoint</small></p></li>
-        <li class="layer reveal"><span class="n">04</span><p>A real, shipped tool<small>Built with Claude Code, live on the web</small></p></li>
-        <li class="layer reveal"><span class="n">05</span><p>Automations, WhatsApp &amp; voice agents<small>Work that runs while you sleep, via Make.com, n8n and MCP, plus a security check</small></p></li>
-        <li class="layer reveal"><span class="n">06</span><p>A creative production pipeline<small>One brief into image, video, voice and formats</small></p></li>
-        <li class="layer reveal"><span class="n">07</span><p>Data pipeline &amp; AI search visibility<small>Real crawled data, an ROI scorecard, and getting cited inside AI answers</small></p></li>
-        <li class="layer reveal"><span class="n">08</span><p>A multi-agent AI team<small>Researcher, drafter and reviewer, working together</small></p></li>
-        <li class="layer last reveal"><span class="n">★</span><p>Demo Day + your 90-day roadmap<small>The whole build, presented live to the cohort and mentors</small></p></li>
+        <li class="layer reveal"><span class="n">01</span><p>Your AI foundation<small>A clear map of AI and a starter prompt kit · Session 1</small></p></li>
+        <li class="layer reveal"><span class="n">02</span><p>Your brand's Claude Project<small>Files, instructions and a 30-day content plan · Session 2</small></p></li>
+        <li class="layer reveal"><span class="n">03</span><p>Your first Skill + a shareable page<small>Teach Claude a job once, use it every time · Session 3</small></p></li>
+        <li class="layer reveal"><span class="n">04</span><p>Connected apps + a task that runs itself<small>Chrome, Gmail, Drive, Notion and Cowork · Session 4</small></p></li>
+        <li class="layer reveal"><span class="n">05</span><p>A live D2C landing page<small>Built with Claude Code, live on Vercel · Session 6</small></p></li>
+        <li class="layer reveal"><span class="n">06</span><p>A full ad set in 4 sizes<small>Static and video ads, angles taken from real reviews · Session 7</small></p></li>
+        <li class="layer reveal"><span class="n">07</span><p>Live campaigns + a Monday report<small>Meta and Google ads that report on themselves · Session 8</small></p></li>
+        <li class="layer reveal"><span class="n">08</span><p>Your Claude content team<small>A hook bank, your voice skill and 3 reels · Session 9</small></p></li>
+        <li class="layer last reveal"><span class="n">★</span><p>Showcase Day<small>Your final project, presented live to the cohort and mentors · Session 10</small></p></li>
       </ol>
     </div>
   </div>
 </section>
 
-<!-- ═══════════ SCHEDULE ═══════════ -->
+<!-- ═══════════ CURRICULUM ═══════════ -->
 <section class="sched" id="schedule">
   <div class="wrap">
     <div class="sched-head">
       <div>
-        <span class="sched-badge reveal">▶ the 30-day schedule</span>
-        <h2 class="h2 reveal">Your next <em>30 days,</em><br>mapped out.</h2>
-        <p class="lead reveal">Two sessions a week, 1 hr each: roughly a quarter theory you can verify, three quarters building. Basics are done in the first two weeks. Everything after is advanced.</p>
+        <span class="sched-badge reveal">▶ the curriculum</span>
+        <h2 class="h2 reveal">10 sessions,<br><em>mapped out.</em></h2>
+        <p class="lead reveal">Two live online sessions a week. The basics are done by Session 3, Session 5 is a doubt-clearing checkpoint, and Session 10 is Showcase Day.</p>
       </div>
       <div class="sched-stats reveal">
-        <div><b>8</b><span>live sessions</span></div>
+        <div><b>10</b><span>live sessions</span></div>
         <div><b>2×</b><span>every week</span></div>
-        <div><b>75%</b><span>hands-on building</span></div>
+        <div><b>5</b><span>weeks, start to showcase</span></div>
       </div>
     </div>
 
-    <div class="map reveal" id="map" aria-label="Schedule overview"></div>
+    <div class="map reveal" id="map" aria-label="Curriculum overview"></div>
     <div class="legend reveal">
       <span><i style="background:#10224a;border-color:#3b82f6"></i>Basics</span>
       <span><i style="background:#24104f;border-color:#7C3AED"></i>Advanced</span>
-      <span><i style="background:#E8F048;border-color:#E8F048"></i>Checkpoint &amp; Demo Day</span>
+      <span><i style="background:#E8F048;border-color:#E8F048"></i>Checkpoint &amp; Showcase Day</span>
     </div>
 
     <div class="weeks" id="weeks"></div>
 
     <div class="sched-foot reveal">
-      <p><b>Tap any session</b> to see the theory, what you'll build and the tools you'll use.</p>
+      <p><b>Tap any session</b> to see what you'll learn, what you walk out with and the tools you'll use.</p>
+      <a class="btn btn-yellow js-enroll" href="#pricing">Reserve your seat →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ ON YOUR OWN VS THE COHORT ═══════════ -->
+<section>
+  <div class="wrap">
+    <span class="pixel tag reveal">// why a cohort</span>
+    <h2 class="h2 reveal">YouTube can teach you Claude.<br>It can't <em>check your build.</em></h2>
+    <div class="vs reveal">
+      <div class="vs-row vs-head"><span></span><span>On your own</span><span>In Cohort 02</span></div>
+      <div class="vs-row"><span>The path</span><span>Random videos, in random order</span><span>10 sessions, each one building on the last</span></div>
+      <div class="vs-row"><span>Context</span><span>Every chat starts from zero</span><span>Projects and Skills that know your brand</span></div>
+      <div class="vs-row"><span>When it breaks</span><span>Stuck for days on one error</span><span>Fixed live in the session, or in the group</span></div>
+      <div class="vs-row"><span>Homework</span><span>Notes you never open again</span><span>A copy-paste prompt kit after every session</span></div>
+      <div class="vs-row"><span>Momentum</span><span>Quit by week two</span><span>A batch that keeps you building</span></div>
+      <div class="vs-row"><span>The result</span><span>Tools you tried once</span><span>A finished project, shown on Showcase Day</span></div>
+    </div>
+    <div class="cta-band reveal">
+      <div><span class="pixel">// ready to build?</span><p>Cohort 02 · live online · 10 sessions · ₹30,000</p></div>
       <a class="btn btn-yellow js-enroll" href="#pricing">Reserve your seat →</a>
     </div>
   </div>
 </section>
 
 <!-- ═══════════ WHAT'S INCLUDED ═══════════ -->
-<section id="included">
+<section class="alt" id="included">
   <div class="wrap">
     <span class="pixel tag reveal">// what's included</span>
     <h2 class="h2 reveal">Everything you need<br>to <em>finish the build.</em></h2>
-    <p class="lead reveal">Every session is offline, in a room with your cohort and mentors. Questions get answered while you're building, not three days later on a forum.</p>
+    <p class="lead reveal">Every session is live and online, with your cohort and mentors. Questions get answered while you're building, not three days later on a forum.</p>
     <div class="get-grid">
       <div class="get-img reveal">
-        <img src="https://images.unsplash.com/flagged/photo-1576485436509-a7d286952b65?w=1200&q=78&auto=format&fit=crop" alt="A hands-on session with professionals around a table" loading="lazy">
-        <span class="badge">offline · in person</span>
+        <img src="https://images.unsplash.com/photo-1653923787829-bfdebad30bb6?w=1200&q=78&auto=format&fit=crop" alt="Two people building on their laptops" loading="lazy">
+        <span class="badge">live · online</span>
       </div>
       <div class="gets">
-        <div class="get reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>In-person sessions</h3><p>Build side by side with your cohort and mentors.</p></div>
-        <div class="get reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></div><h3>Every session as a PDF</h3><p>Decks and notes for all 8 sessions, yours to keep.</p></div>
-        <div class="get reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Live Q&amp;A, every session</h3><p>10 to 15 minutes set aside each time, just for your questions.</p></div>
-        <div class="get reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div><h3>A basics checkpoint</h3><p>1:1 troubleshooting before the advanced half begins.</p></div>
-        <div class="get reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><h3>Demo Day</h3><p>Present your build live, and leave with a 90-day roadmap.</p></div>
-        <div class="get reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H5.17L4 17.17V4z"/><line x1="8" y1="9" x2="16" y2="9"/><line x1="8" y1="12" x2="13" y2="12"/></svg></div><h3>30-day builders' channel</h3><p>Stuck between sessions? Mentors and your cohort are a message away.</p></div>
+        <div class="get reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="13" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div><h3>Live online sessions</h3><p>10 live sessions, with time for your questions in every one.</p></div>
+        <div class="get reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg></div><h3>Decks, notes &amp; prompt kits</h3><p>Every session as a PDF, plus copy-paste homework prompts.</p></div>
+        <div class="get reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div><h3>Sample brand files</h3><p>Ready practice files, so you can build even before you use your own data.</p></div>
+        <div class="get reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div><h3>A doubt-clearing checkpoint</h3><p>Session 5 is set aside for Q&amp;A and fixing what broke.</p></div>
+        <div class="get reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><h3>Showcase Day</h3><p>Submit and present your final project to the cohort and mentors.</p></div>
+        <div class="get reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v12H5.17L4 17.17V4z"/><line x1="8" y1="9" x2="16" y2="9"/><line x1="8" y1="12" x2="13" y2="12"/></svg></div><h3>Builders' community channel</h3><p>Stuck between sessions? Mentors and your cohort are a message away.</p></div>
       </div>
     </div>
   </div>
 </section>
 
 <!-- ═══════════ MENTOR ═══════════ -->
-<section class="alt">
+<section>
   <div class="wrap">
     <span class="pixel tag reveal">// your mentor</span>
     <h2 class="h2 reveal">Learn from someone who <em>builds</em> with Claude.</h2>
@@ -774,10 +974,16 @@
         <p class="role">Founder, YNF &amp; Sphere Labs</p>
         <p>Nakshatra founded YNF and runs Sphere Labs, its home for AI and tech work. He leads Builders Day Club's hands-on Claude workshops for professionals and founders, and makes content on AI, tech and culture.</p>
         <p>Expect fewer slides and more "open your laptop, let's build it now".</p>
-        <div class="pills"><span>Claude workflows</span><span>Sphere Labs</span><span>Builders Day Club</span></div>
+        <div class="m-stats">
+          <div><b>2019</b><span>YNF founded, now a leading creator marketing agency in Rajasthan</span></div>
+          <div><b>~30K</b><span>Instagram followers, grown from zero</span></div>
+          <div><b>5M+</b><span>views in about three months</span></div>
+          <div><b>800+</b><span>creators in Creators Den</span></div>
+        </div>
+        <div class="pills"><span>Claude workflows</span><span>Sphere Labs</span><span>Builders Day Club</span><span>Creators Den</span></div>
         <div class="gallery">
           <figure><img src="https://images.unsplash.com/photo-1559089717-698da4a8d2c9?w=700&q=78&auto=format&fit=crop" alt="Builders at a community night" loading="lazy"><figcaption>build together</figcaption></figure>
-          <figure><img src="https://images.unsplash.com/photo-1653923787829-bfdebad30bb6?w=700&q=78&auto=format&fit=crop" alt="Two professionals working on laptops" loading="lazy"><figcaption>ship together</figcaption></figure>
+          <figure><img src="https://images.unsplash.com/flagged/photo-1576485436509-a7d286952b65?w=700&q=78&auto=format&fit=crop" alt="A hands-on session with professionals around a table" loading="lazy"><figcaption>ship together</figcaption></figure>
           <figure><img src="https://images.unsplash.com/photo-1577962917302-cd874c4e31d2?w=700&q=78&auto=format&fit=crop" alt="A team session with a presenter" loading="lazy"><figcaption>learn together</figcaption></figure>
         </div>
       </div>
@@ -790,31 +996,32 @@
   <div class="wrap">
     <div class="center">
       <span class="pixel tag reveal">// reserve your seat</span>
-      <h2 class="h2 reveal">One seat. One build.<br><em>One price.</em></h2>
+      <h2 class="h2 reveal">One seat. Ten sessions.<br><em>One price.</em></h2>
     </div>
     <div class="price-card reveal">
       <div class="pc-left">
         <div class="pc-head">
           <img src="/assets/logo.jpg" alt="Builders Day Club logo">
-          <div><span class="pixel" data-cohort-name>claude cohort</span><strong>Full cohort · 1 seat</strong></div>
+          <div><span class="pixel" data-cohort-name>claude cohort 2</span><strong>Full cohort · 1 seat · live online</strong></div>
         </div>
-        <div class="pc-was">₹70,000</div>
-        <div class="pc-now"><b>₹50,000</b><span>/ person</span></div>
+        <div class="pc-was">₹40,000</div>
+        <div class="pc-now"><b>₹30,000</b><span>/ person</span></div>
         <p class="pc-single">The fee covers one participant. Coming with your team? Each person books their own seat.</p>
-        <span class="save">you save ₹20,000</span>
+        <span class="save">you save ₹10,000</span>
         <a class="btn btn-yellow js-enroll" href="#pricing">Reserve your seat →</a>
-        <p class="pc-note">Bring a laptop and a paid Claude plan (Pro or above). We set everything up together in Session 1.</p>
+        <p class="pc-note">Two steps: fill in a short form, then pay securely on Razorpay. Bring a laptop and a paid Claude plan (Pro or above).</p>
+        <a class="pay-direct" data-pay-link href="#pricing" target="_blank" rel="noopener">Already filled in the form? Pay here →</a>
       </div>
       <div class="pc-right">
         <h4>Everything that's included</h4>
         <ul class="pc-list">
-          <li>8 hands-on, in-person sessions (1 hr each)</li>
-          <li>Decks and notes for every session, as PDFs</li>
-          <li>A basics checkpoint + Demo Day</li>
+          <li>10 live online sessions</li>
+          <li>Decks, notes and prompt kits for every session, as PDFs</li>
+          <li>Sample brand files to practise on</li>
           <li>Live Q&amp;A in every session</li>
-          <li>One real AI build, mentored from Session 1 to Demo Day</li>
-          <li>30 days in the builders' community channel</li>
-          <li>A 90-day roadmap to keep going after Demo Day</li>
+          <li>A doubt-clearing checkpoint in Session 5</li>
+          <li>Showcase Day: present your final project</li>
+          <li>The builders' community channel</li>
         </ul>
       </div>
     </div>
@@ -825,7 +1032,7 @@
 <section class="alt" id="faq">
   <div class="wrap">
     <div class="center">
-      <span class="pixel tag reveal">// frequently asked</span>
+      <span class="pixel tag reveal">// still deciding?</span>
       <h2 class="h2 reveal">Got <em>questions?</em></h2>
     </div>
     <div class="faq" id="faqList"></div>
@@ -838,7 +1045,7 @@
     <img class="logo-big reveal" src="/assets/logo.jpg" alt="Builders Day Club logo">
     <span class="pixel tag reveal">// ready to build?</span>
     <h2 class="reveal">Your AI team is <em>waiting.</em></h2>
-    <p class="lead reveal">₹50,000 per person (regular ₹70,000). It's an in-person batch, so seats are limited.</p>
+    <p class="lead reveal">Cohort 02 · live online · ₹30,000 per person (regular ₹40,000).</p>
     <a class="btn btn-yellow js-enroll reveal" href="#pricing">Reserve your seat →</a>
   </div>
 </section>
@@ -861,38 +1068,139 @@
   <span id="hudText"></span>
   <button type="button" id="hudBtn"></button>
 </div>
-<!-- Reserve-seat popup form -->
+<!-- Reserve-seat popup form: 3 steps, then Razorpay -->
 <div class="rs-overlay" id="rsOverlay" role="dialog" aria-modal="true" aria-labelledby="rsTitle">
   <div class="rs-box">
     <div class="rs-bar"><i></i><i></i><i></i><span class="pixel">reserve_seat.exe</span><button type="button" class="rs-close" id="rsClose" aria-label="Close">✕</button></div>
     <div class="rs-body">
       <form id="rsForm" novalidate>
         <h3 id="rsTitle">Reserve your <em>seat.</em></h3>
-        <p class="rs-sub">Share a few details and we'll get in touch to confirm your seat and share payment details. No payment needed right now.</p>
-        <div class="rs-price"><s>₹70,000</s><b>₹50,000</b> per person</div>
-        <div class="rs-grid">
-          <div class="rs-field full"><label for="rsName">Full name <span>*</span></label><input id="rsName" name="name" autocomplete="name" maxlength="120" required></div>
-          <div class="rs-field"><label for="rsEmail">Email <span>*</span></label><input id="rsEmail" name="email" type="email" autocomplete="email" maxlength="160" required></div>
-          <div class="rs-field"><label for="rsPhone">WhatsApp number <span>*</span></label><input id="rsPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="+91" required></div>
-          <div class="rs-field"><label for="rsRole">I work in <span>*</span></label>
-            <select id="rsRole" name="role" required>
-              <option value="">Choose one</option>
-              <option>Marketing</option><option>Finance</option><option>Sales</option><option>Tech</option><option>Founder</option><option>Other</option>
-            </select>
+        <p class="rs-sub">Three quick steps, about 2 minutes, so we know who's joining. Then you pay on Razorpay to lock your seat in Cohort 02.</p>
+        <div class="rs-price"><s>₹40,000</s><b>₹30,000</b> per person · live online</div>
+        <div class="rs-steps" id="rsSteps" aria-hidden="true"><span class="on">1 · You</span><span>2 · Your work</span><span>3 · You &amp; AI</span></div>
+
+        <fieldset class="rs-step">
+          <legend>About you</legend>
+          <div class="rs-grid">
+            <div class="rs-field full"><label for="rsName">Full name <span>*</span></label><input id="rsName" name="name" autocomplete="name" maxlength="120" required data-msg="Please enter your name."></div>
+            <div class="rs-field"><label for="rsEmail">Email <span>*</span></label><input id="rsEmail" name="email" type="email" autocomplete="email" maxlength="160" required data-msg="Please enter your email."></div>
+            <div class="rs-field"><label for="rsPhone">WhatsApp number <span>*</span></label><input id="rsPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" placeholder="+91" required data-msg="Please enter your WhatsApp number."></div>
+            <div class="rs-field"><label for="rsAge">Age group <span>*</span></label>
+              <select id="rsAge" name="age" required data-msg="Please choose your age group.">
+                <option value="">Choose one</option><option>18–22</option><option>23–27</option><option>28–34</option><option>35–44</option><option>45–54</option><option>55+</option>
+              </select>
+            </div>
+            <div class="rs-field"><label for="rsGender">Gender</label>
+              <select id="rsGender" name="gender">
+                <option value="">Choose one</option><option>Woman</option><option>Man</option><option>Non-binary</option><option>Prefer not to say</option>
+              </select>
+            </div>
+            <div class="rs-field"><label for="rsCity">City <span>*</span></label><input id="rsCity" name="city" autocomplete="address-level2" maxlength="80" placeholder="e.g. Jaipur" required data-msg="Please enter your city."></div>
+            <div class="rs-field"><label for="rsState">State / country <span>*</span></label><input id="rsState" name="state" autocomplete="address-level1" maxlength="80" placeholder="e.g. Rajasthan" required data-msg="Please enter your state or country."></div>
           </div>
-          <div class="rs-field"><label for="rsCity">City</label><input id="rsCity" name="city" autocomplete="address-level2" maxlength="80" placeholder="e.g. Jaipur"></div>
-          <div class="rs-field full"><label for="rsCompany">Company / what you do</label><input id="rsCompany" name="company" autocomplete="organization" maxlength="160"></div>
-          <div class="rs-field full"><label for="rsGoal">What would you like to build with Claude?</label><textarea id="rsGoal" name="goal" maxlength="1000" placeholder="One real problem from your work"></textarea></div>
-          <div class="rs-hp" aria-hidden="true"><label for="rsWebsite">Website</label><input id="rsWebsite" name="website" tabindex="-1" autocomplete="off"></div>
-        </div>
+        </fieldset>
+
+        <fieldset class="rs-step" hidden>
+          <legend>Your work</legend>
+          <div class="rs-grid">
+            <div class="rs-field"><label for="rsOcc">What do you do? <span>*</span></label>
+              <select id="rsOcc" name="occupation" required data-msg="Please tell us what you do.">
+                <option value="">Choose one</option><option>Founder / business owner</option><option>Working professional</option><option>Freelancer / consultant</option><option>Agency owner</option><option>Content creator</option><option>Student</option><option>Other</option>
+              </select>
+            </div>
+            <div class="rs-field"><label for="rsInd">Industry <span>*</span></label>
+              <select id="rsInd" name="industry" required data-msg="Please choose your industry.">
+                <option value="">Choose one</option><option>D2C / e-commerce</option><option>Marketing / advertising / agency</option><option>Media / content</option><option>IT / software / SaaS</option><option>Finance / banking / CA</option><option>Education / coaching</option><option>Real estate</option><option>Healthcare / wellness</option><option>Hospitality / travel / food</option><option>Retail / manufacturing / trading</option><option>Consulting / services</option><option>Other</option>
+              </select>
+            </div>
+            <div class="rs-field"><label for="rsDesig">Your role <span>*</span></label><input id="rsDesig" name="designation" maxlength="100" placeholder="e.g. Founder, Marketing Manager" required data-msg="Please enter your role."></div>
+            <div class="rs-field"><label for="rsCompany">Company / brand name</label><input id="rsCompany" name="company" autocomplete="organization" maxlength="120"></div>
+            <div class="rs-field"><label for="rsTeam">Team size <span>*</span></label>
+              <select id="rsTeam" name="team" required data-msg="Please choose your team size.">
+                <option value="">Choose one</option><option>Just me</option><option>2–10</option><option>11–50</option><option>51–200</option><option>200+</option>
+              </select>
+            </div>
+            <div class="rs-field"><label for="rsExp">Work experience <span>*</span></label>
+              <select id="rsExp" name="experience" required data-msg="Please choose your work experience.">
+                <option value="">Choose one</option><option>Under 1 year</option><option>1–3 years</option><option>3–5 years</option><option>5–10 years</option><option>10+ years</option>
+              </select>
+            </div>
+            <div class="rs-field"><label for="rsStore">Do you sell online?</label>
+              <select id="rsStore" name="store">
+                <option value="">Choose one</option><option>Yes, on Shopify</option><option>Yes, on another website</option><option>Yes, on marketplaces only</option><option>Not yet, planning to</option><option>No</option>
+              </select>
+            </div>
+            <div class="rs-field"><label for="rsAds">Monthly ad spend</label>
+              <select id="rsAds" name="adspend">
+                <option value="">Choose one</option><option>Not running ads</option><option>Under ₹25,000</option><option>₹25,000 – ₹1 lakh</option><option>₹1 – 5 lakh</option><option>₹5 lakh+</option><option>Not sure</option>
+              </select>
+            </div>
+            <div class="rs-field full"><label for="rsSite">Website or Instagram page</label><input id="rsSite" name="site" maxlength="160" placeholder="e.g. yourbrand.com or @yourbrand"></div>
+          </div>
+        </fieldset>
+
+        <fieldset class="rs-step" hidden>
+          <legend>You and AI</legend>
+          <div class="rs-grid">
+            <div class="rs-field"><label for="rsAi">How often do you use AI? <span>*</span></label>
+              <select id="rsAi" name="aiuse" required data-msg="Please tell us how often you use AI.">
+                <option value="">Choose one</option><option>Haven't really started</option><option>A few times a month</option><option>Every week</option><option>Every day for work</option><option>I build with AI tools or APIs</option>
+              </select>
+            </div>
+            <div class="rs-field"><label for="rsPlan">Your Claude plan <span>*</span></label>
+              <select id="rsPlan" name="plan" required data-msg="Please choose your Claude plan.">
+                <option value="">Choose one</option><option>No account yet</option><option>Free</option><option>Pro</option><option>Max</option><option>Team / Enterprise</option><option>Not sure</option>
+              </select>
+            </div>
+            <div class="rs-field full"><label>How techy are you? <span>*</span></label>
+              <div class="rs-chips" role="radiogroup" aria-label="How techy are you?">
+                <label><input type="radio" name="tech" value="Non-technical" required data-msg="Please pick how techy you are."><span>Non-technical</span></label>
+                <label><input type="radio" name="tech" value="A bit techy"><span>A bit techy</span></label>
+                <label><input type="radio" name="tech" value="Very technical"><span>Very technical</span></label>
+              </div>
+            </div>
+            <div class="rs-field full"><label>What are you most excited about? <span class="rs-hint">pick any</span></label>
+              <div class="rs-chips">
+                <label><input type="checkbox" name="interests" value="Prompting & Projects"><span>Prompting &amp; Projects</span></label>
+                <label><input type="checkbox" name="interests" value="Skills & Artifacts"><span>Skills &amp; Artifacts</span></label>
+                <label><input type="checkbox" name="interests" value="Chrome, connectors & Cowork"><span>Chrome, connectors &amp; Cowork</span></label>
+                <label><input type="checkbox" name="interests" value="Websites with Claude Code"><span>Websites with Claude Code</span></label>
+                <label><input type="checkbox" name="interests" value="Ad creatives"><span>Ad creatives</span></label>
+                <label><input type="checkbox" name="interests" value="Running Meta & Google ads"><span>Running Meta &amp; Google ads</span></label>
+                <label><input type="checkbox" name="interests" value="Content & reels"><span>Content &amp; reels</span></label>
+              </div>
+            </div>
+            <div class="rs-field full"><label for="rsGoal">What do you want to build or automate with Claude? <span>*</span></label><textarea id="rsGoal" name="goal" maxlength="600" placeholder="One real problem from your work or business" required data-msg="Please tell us what you'd like to build."></textarea></div>
+            <div class="rs-field"><label for="rsSource">How did you hear about us? <span>*</span></label>
+              <select id="rsSource" name="source" required data-msg="Please tell us how you heard about us.">
+                <option value="">Choose one</option><option>Instagram</option><option>LinkedIn</option><option>YouTube</option><option>WhatsApp group</option><option>Friend / colleague</option><option>Builders Day Club event</option><option>Cohort 1 alumni</option><option>Google search</option><option>Other</option>
+              </select>
+            </div>
+            <div class="rs-field"><label for="rsAttend">Can you join live? <span>*</span></label>
+              <select id="rsAttend" name="attend" required data-msg="Please tell us if you can join the sessions live.">
+                <option value="">Choose one</option><option>Yes, every session</option><option>Most sessions</option><option>Not sure yet</option>
+              </select>
+            </div>
+            <div class="rs-field full"><label for="rsHandle">Instagram or LinkedIn profile</label><input id="rsHandle" name="handle" maxlength="160" placeholder="@handle or profile link"></div>
+            <label class="rs-consent"><input type="checkbox" name="consent" required data-msg="Please tick the box so we can contact you about your seat."><span>I'm happy to be contacted on WhatsApp and email about Cohort 02.</span></label>
+          </div>
+        </fieldset>
+
+        <div class="rs-hp" aria-hidden="true"><label for="rsWebsite">Website</label><input id="rsWebsite" name="website" tabindex="-1" autocomplete="off"></div>
         <p class="rs-err" id="rsErr" role="alert"></p>
-        <button type="submit" class="btn btn-yellow rs-submit" id="rsSubmit">Reserve my seat →</button>
+        <div class="rs-nav">
+          <button type="button" class="btn btn-ghost" id="rsBack" hidden>← Back</button>
+          <button type="button" class="btn btn-yellow" id="rsNext">Next →</button>
+          <button type="submit" class="btn btn-yellow rs-submit" id="rsSubmit" hidden>Submit &amp; pay →</button>
+        </div>
         <p class="rs-alt">Prefer to chat? <a href="https://ig.me/m/buildersdayclub" target="_blank" rel="noopener noreferrer">DM us on Instagram</a></p>
       </form>
       <div class="rs-done" id="rsDone">
         <div class="rs-check">✓</div>
-        <h3>You're on the <em>list.</em></h3>
-        <p>Thanks, <b id="rsDoneName"></b>. We'll reach out on WhatsApp or email to confirm your seat and share payment details.</p>
+        <h3>Almost there, <em id="rsDoneName"></em>.</h3>
+        <p>Your details are in. Now pay <b>₹30,000</b> on Razorpay to lock your seat in Cohort 02. We'll confirm on WhatsApp once the payment goes through.</p>
+        <a class="btn btn-yellow" id="rsPay" data-pay-link href="#pricing" target="_blank" rel="noopener">Pay ₹30,000 on Razorpay →</a>
+        <p class="rs-note">The payment page opens in a new tab.</p>
         <button type="button" class="btn btn-ghost" id="rsDoneClose">Back to the page</button>
       </div>
     </div>
@@ -903,41 +1211,71 @@
 
 <!-- Mobile sticky enrol bar -->
 <div class="mbar" id="mbar">
-  <div class="p"><s>₹70,000</s><strong>₹50,000</strong> <small>/ person</small></div>
+  <div class="p"><s>₹40,000</s><strong>₹30,000</strong> <small>/ person</small></div>
   <a class="btn btn-yellow btn-sm js-enroll" href="#pricing">Reserve seat →</a>
 </div>
 
 <script>
   /* ═══════════════════════════════════════════════════════
      EDIT HERE
-     COHORT_NAME — shown in the top bar, pricing card and tab title.
-     Every "Reserve" button opens the seat form. Submissions show up in
-     the admin panel under "Cohort Leads".
-     CLAUDES     — how many flying Claudes appear (0 turns them off).
+     COHORT_NAME       — shown in the top bar and pricing card, and sent with
+                         every form entry so Cohort 2 leads stay separate.
+     PAY_URL           — the Razorpay page people go to after the form.
+     START_DATE        — e.g. 'Starts 10 Jan 2027'. Leave '' to keep it off
+                         the top banner.
+     PARTNER_BADGE_IMG — the official Claude Startups partner badge, if you
+                         have one (e.g. '/assets/claude-startups-partner.png').
+                         Leave '' to show the Claude mark instead.
+     CLAUDES           — how many flying Claudes appear (0 turns them off).
+     Prices are written in the page itself: search for ₹30,000 and ₹40,000.
+     Form entries show up in the admin panel under "Cohort Leads". The extra
+     answers (age, industry, team size and so on) arrive in the "goal" field,
+     one line per answer, under the person's own answer.
      ═══════════════════════════════════════════════════════ */
-  const COHORT_NAME = 'Claude Cohort';
-  const CLAUDES     = 4;
+  const COHORT_NAME       = 'Claude Cohort 2';
+  const PAY_URL           = 'https://pages.razorpay.com/Cohort2';
+  const START_DATE        = '';
+  const PARTNER_BADGE_IMG = '';
+  const CLAUDES           = 4;
 
   document.title = COHORT_NAME + ' — Builders Day Club';
   document.querySelectorAll('[data-cohort-name]').forEach(el => el.textContent = COHORT_NAME.toLowerCase());
-  /* ── Reserve-seat popup form ── */
+  document.querySelectorAll('[data-pay-link]').forEach(a => a.setAttribute('href', PAY_URL));
+  if (START_DATE) document.querySelectorAll('[data-start]').forEach(el => el.textContent = START_DATE + ' · ');
+
+  /* ── Reserve-seat form: 3 short steps, then Razorpay ── */
   (function () {
     const SUPABASE_URL  = 'https://sfmjxhctzpiuahitzhyt.supabase.co';
     const SUPABASE_ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNmbWp4aGN0enBpdWFoaXR6aHl0Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ4NzY4MTIsImV4cCI6MjEwMDQ1MjgxMn0.4NAWH2BEmiJeCy-h9dPJQ8ESbxYLPPXQjO-quV9oRNw';
-    const overlay = document.getElementById('rsOverlay');
-    const form    = document.getElementById('rsForm');
-    const done    = document.getElementById('rsDone');
-    const errEl   = document.getElementById('rsErr');
-    const submit  = document.getElementById('rsSubmit');
     const $ = id => document.getElementById(id);
-    let lastFocus = null;
+    const overlay = $('rsOverlay'), form = $('rsForm'), done = $('rsDone'), errEl = $('rsErr');
+    const box = overlay.querySelector('.rs-box');
+    const steps = [...form.querySelectorAll('.rs-step')];
+    const marks = [...document.querySelectorAll('#rsSteps span')];
+    const backBtn = $('rsBack'), nextBtn = $('rsNext'), submit = $('rsSubmit');
+    const SUBMIT_TEXT = submit.textContent;
+    let step = 0, lastFocus = null;
+
+    function showStep(i) {
+      step = i;
+      steps.forEach((s, k) => { s.hidden = k !== i; });
+      marks.forEach((m, k) => { m.classList.toggle('on', k === i); m.classList.toggle('done', k < i); });
+      backBtn.hidden = i === 0;
+      nextBtn.hidden = i === steps.length - 1;
+      submit.hidden = i !== steps.length - 1;
+      errEl.style.display = 'none';
+      box.scrollTop = 0;
+    }
 
     function openForm(e) {
       if (e) e.preventDefault();
       lastFocus = document.activeElement;
       overlay.classList.add('open');
       document.body.classList.add('rs-lock');
-      setTimeout(() => (done.style.display === 'block' ? $('rsDoneClose') : $('rsName')).focus(), 60);
+      setTimeout(() => {
+        const target = done.style.display === 'block' ? $('rsPay') : steps[step].querySelector('input, select, textarea');
+        if (target) target.focus();
+      }, 60);
     }
     function closeForm() {
       overlay.classList.remove('open');
@@ -955,22 +1293,64 @@
     overlay.addEventListener('click', e => { if (e.target === overlay) closeForm(); });
     document.addEventListener('keydown', e => { if (e.key === 'Escape' && overlay.classList.contains('open')) closeForm(); });
 
-    function showErr(msg, field) {
+    function fail(msg, el) {
       errEl.textContent = msg; errEl.style.display = 'block';
-      if (field) { field.classList.add('bad'); field.focus(); }
+      if (el) {
+        el.classList.add('bad');
+        const f = el.matches('.rs-chips') ? el.querySelector('input') : el;
+        if (f && f.focus) f.focus({ preventScroll: true });
+        el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+      }
+      return false;
     }
-    form.querySelectorAll('input, select, textarea').forEach(el => el.addEventListener('input', () => el.classList.remove('bad')));
+    function checkStep(i) {
+      const s = steps[i], seen = new Set();
+      for (const el of s.querySelectorAll('[required]')) {
+        if (el.type === 'radio') {
+          if (seen.has(el.name)) continue;
+          seen.add(el.name);
+          if (!s.querySelector('input[name="' + el.name + '"]:checked')) return fail(el.dataset.msg || 'Please pick one option.', el.closest('.rs-chips'));
+          continue;
+        }
+        if (el.type === 'checkbox') { if (!el.checked) return fail(el.dataset.msg || 'Please tick this box.', el); continue; }
+        const v = el.value.trim();
+        if (!v) return fail(el.dataset.msg || 'Please fill this in.', el);
+        if (el.type === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) return fail('Please enter a valid email.', el);
+        if (el.type === 'tel' && v.replace(/\D/g, '').length < 10) return fail('Please enter a valid WhatsApp number.', el);
+      }
+      return true;
+    }
+    const clearBad = e => {
+      e.target.classList.remove('bad');
+      errEl.style.display = 'none';
+      const g = e.target.closest('.rs-chips');
+      if (g) g.classList.remove('bad');
+    };
+    form.addEventListener('input', clearBad);
+    form.addEventListener('change', clearBad);
+    nextBtn.addEventListener('click', () => { if (checkStep(step)) showStep(step + 1); });
+    backBtn.addEventListener('click', () => showStep(step - 1));
+
+    const val = n => { const el = form.elements[n]; return el ? String(el.value || '').trim() : ''; };
+    const picked = n => [...form.querySelectorAll('input[name="' + n + '"]:checked')].map(x => x.value);
 
     form.addEventListener('submit', async e => {
       e.preventDefault();
+      if (step < steps.length - 1) { if (checkStep(step)) showStep(step + 1); return; }
       errEl.style.display = 'none';
-      if ($('rsWebsite').value) return;               // spam bot filled the hidden field
-      const name = $('rsName').value.trim(), email = $('rsEmail').value.trim(),
-            phone = $('rsPhone').value.trim(), role = $('rsRole').value;
-      if (!name)  return showErr('Please enter your name.', $('rsName'));
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return showErr('Please enter a valid email.', $('rsEmail'));
-      if (phone.replace(/\D/g, '').length < 10) return showErr('Please enter a valid WhatsApp number.', $('rsPhone'));
-      if (!role)  return showErr('Please choose what you work in.', $('rsRole'));
+      if (val('website')) return;                     // spam bot filled the hidden field
+      if (!checkStep(step)) return;
+
+      const name = val('name');
+      const about = [
+        ['Age', val('age')], ['Gender', val('gender')], ['Location', [val('city'), val('state')].filter(Boolean).join(', ')],
+        ['Does', val('occupation')], ['Industry', val('industry')], ['Role', val('designation')], ['Company', val('company')],
+        ['Team size', val('team')], ['Experience', val('experience')], ['Sells online', val('store')],
+        ['Ad spend / month', val('adspend')], ['Website / page', val('site')],
+        ['AI use', val('aiuse')], ['Claude plan', val('plan')], ['Tech comfort', val('tech')],
+        ['Interested in', picked('interests').join(', ')], ['Heard from', val('source')],
+        ['Joins live', val('attend')], ['Profile', val('handle')]
+      ].filter(([, v]) => v).map(([k, v]) => k + ': ' + v).join('\n');
 
       submit.disabled = true; submit.textContent = 'Sending…';
       try {
@@ -978,8 +1358,11 @@
           method: 'POST',
           headers: { 'Content-Type': 'application/json', apikey: SUPABASE_ANON, Authorization: 'Bearer ' + SUPABASE_ANON },
           body: JSON.stringify({
-            p_cohort: COHORT_NAME, p_name: name, p_email: email, p_phone: phone, p_role: role,
-            p_company: $('rsCompany').value.trim(), p_city: $('rsCity').value.trim(), p_goal: $('rsGoal').value.trim()
+            p_cohort: COHORT_NAME, p_name: name, p_email: val('email'), p_phone: val('phone'),
+            p_role: [val('occupation'), val('industry')].filter(Boolean).join(' · '),
+            p_company: [val('company'), val('designation')].filter(Boolean).join(' · '),
+            p_city: [val('city'), val('state')].filter(Boolean).join(', '),
+            p_goal: val('goal') + '\n\n— About them —\n' + about
           })
         });
         const data = await res.json().catch(() => null);
@@ -991,69 +1374,146 @@
         $('rsDoneName').textContent = name.split(' ')[0];
         form.style.display = 'none';
         done.style.display = 'block';
-        $('rsDoneClose').focus();
+        box.scrollTop = 0;
+        $('rsPay').focus();
       } catch (err) {
-        showErr(err.message || 'Something went wrong. Please try again.');
+        fail(err.message || 'Something went wrong. Please try again.');
       } finally {
-        submit.disabled = false; submit.textContent = 'Reserve my seat →';
+        submit.disabled = false; submit.textContent = SUBMIT_TEXT;
       }
     });
+
+    showStep(0);
   })();
 
-  /* ── Tools: official logos, all at the same size ── */
-  const LOGOS = {"core": [["Claude", "<svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z\" fill=\"#D97757\" fill-rule=\"nonzero\"></path></svg>"], ["Claude Code", "<svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z\" fill=\"#D97757\" fill-rule=\"evenodd\"></path></svg>"], ["Cowork", "<svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z\" fill=\"#D97757\" fill-rule=\"nonzero\"></path></svg>"], ["MCP", "<svg aria-hidden=\"true\" focusable=\"false\" fill=\"#F0F0F2\" fill-rule=\"evenodd\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15.688 2.343a2.588 2.588 0 00-3.61 0l-9.626 9.44a.863.863 0 01-1.203 0 .823.823 0 010-1.18l9.626-9.44a4.313 4.313 0 016.016 0 4.116 4.116 0 011.204 3.54 4.3 4.3 0 013.609 1.18l.05.05a4.115 4.115 0 010 5.9l-8.706 8.537a.274.274 0 000 .393l1.788 1.754a.823.823 0 010 1.18.863.863 0 01-1.203 0l-1.788-1.753a1.92 1.92 0 010-2.754l8.706-8.538a2.47 2.47 0 000-3.54l-.05-.049a2.588 2.588 0 00-3.607-.003l-7.172 7.034-.002.002-.098.097a.863.863 0 01-1.204 0 .823.823 0 010-1.18l7.273-7.133a2.47 2.47 0 00-.003-3.537z\"></path><path d=\"M14.485 4.703a.823.823 0 000-1.18.863.863 0 00-1.204 0l-7.119 6.982a4.115 4.115 0 000 5.9 4.314 4.314 0 006.016 0l7.12-6.982a.823.823 0 000-1.18.863.863 0 00-1.204 0l-7.119 6.982a2.588 2.588 0 01-3.61 0 2.47 2.47 0 010-3.54l7.12-6.982z\"></path></svg>"], ["Excel", "<svg aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path fill=\"#21A366\" d=\"M23 1.5q.41 0 .7.3q.3.29.3.7v19q0 .41-.3.7q-.29.3-.7.3H7q-.41 0-.7-.3q-.3-.29-.3-.7V18H1q-.41 0-.7-.3q-.3-.29-.3-.7V7q0-.41.3-.7Q.58 6 1 6h5V2.5q0-.41.3-.7q.29-.3.7-.3zM6 13.28l1.42 2.66h2.14l-2.38-3.87l2.34-3.8H7.46l-1.3 2.4l-.05.08l-.04.09l-.64-1.28l-.66-1.29H2.59l2.27 3.82l-2.48 3.85h2.16zM14.25 21v-3H7.5v3zm0-4.5v-3.75H12v3.75zm0-5.25V7.5H12v3.75zm0-5.25V3H7.5v3zm8.25 15v-3h-6.75v3zm0-4.5v-3.75h-6.75v3.75zm0-5.25V7.5h-6.75v3.75zm0-5.25V3h-6.75v3Z\"/></svg>"], ["PowerPoint", "<svg aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path fill=\"#D35230\" d=\"M13.5 1.5q1.453 0 2.795.375t2.508 1.06t2.12 1.641q.956.955 1.641 2.121q.686 1.166 1.061 2.508T24 12t-.375 2.795t-1.06 2.508q-.686 1.166-1.641 2.12q-.955.956-2.121 1.641q-1.166.686-2.508 1.061T13.5 22.5q-1.29 0-2.52-.305q-1.23-.304-2.337-.884T6.58 19.893Q5.625 19.055 4.887 18H.997q-.411 0-.704-.293T0 17.004V6.996q0-.41.293-.703T.996 6h3.89q.739-1.055 1.694-1.893q.955-.837 2.063-1.418q1.107-.58 2.337-.884T13.5 1.5m.75 1.535v8.215h8.215q-.14-1.64-.826-3.076t-1.782-2.531q-1.095-1.096-2.537-1.782t-3.07-.826m-5.262 7.57q0-.68-.228-1.166q-.229-.486-.627-.79q-.399-.305-.938-.446q-.539-.14-1.172-.14H2.848v7.863h1.84v-2.742H5.93q.574 0 1.119-.17t.978-.493q.434-.322.698-.802t.263-1.114M13.5 21q1.172 0 2.262-.287t2.056-.82t1.776-1.278q.808-.744 1.418-1.664t.984-1.986q.375-1.067.469-2.227h-9.703V3.035q-1.735.14-3.27.908T6.797 6h4.207q.41 0 .703.293t.293.703v10.008q0 .41-.293.703t-.703.293H6.797q.644.715 1.412 1.271q.768.557 1.623.944t1.781.586T13.5 21M5.812 9.598q.575 0 .915.228q.34.229.34.838q0 .27-.124.44q-.123.17-.31.275q-.188.105-.422.146t-.445.041H4.687V9.598Z\"/></svg>"], ["Chrome", "<svg aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\"><path fill=\"#fff\" d=\"M128.003 199.216c39.335 0 71.221-31.888 71.221-71.223S167.338 56.77 128.003 56.77S56.78 88.658 56.78 127.993s31.887 71.223 71.222 71.223\"/><path fill=\"#229342\" d=\"M35.89 92.997Q27.92 79.192 17.154 64.02a127.98 127.98 0 0 0 110.857 191.981q17.671-24.785 23.996-35.74q12.148-21.042 31.423-60.251v-.015a63.993 63.993 0 0 1-110.857.017Q46.395 111.19 35.89 92.998\"/><path fill=\"#fbc116\" d=\"M128.008 255.996A127.97 127.97 0 0 0 256 127.997A128 128 0 0 0 238.837 64q-36.372-3.585-53.686-3.585q-19.632 0-57.152 3.585l-.014.01a63.99 63.99 0 0 1 55.444 31.987a63.99 63.99 0 0 1-.001 64.01z\"/><path fill=\"#1a73e8\" d=\"M128.003 178.677c27.984 0 50.669-22.685 50.669-50.67s-22.685-50.67-50.67-50.67c-27.983 0-50.669 22.686-50.669 50.67s22.686 50.67 50.67 50.67\"/><path fill=\"#e33b2e\" d=\"M128.003 64.004H238.84a127.973 127.973 0 0 0-221.685.015l55.419 95.99l.015.008a63.993 63.993 0 0 1 55.415-96.014z\"/></svg>"]], "tools": [["Figma", "<svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4 20a4 4 0 014-4h4v4a4 4 0 01-8 0z\" fill=\"#24CB71\"></path><path d=\"M12 0v8h4a4 4 0 000-8h-4z\" fill=\"#FF7237\"></path><path d=\"M15.967 16a4 4 0 100-8 4 4 0 000 8z\" fill=\"#00B6FF\"></path><path d=\"M4 4a4 4 0 004 4h4V0H8a4 4 0 00-4 4z\" fill=\"#FF3737\"></path><path d=\"M4 12a4 4 0 004 4h4V8H8a4 4 0 00-4 4z\" fill=\"#874FFF\"></path></svg>"], ["Canva", "<svg aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path fill=\"#00C4CC\" d=\"M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12s12-5.373 12-12S18.627 0 12 0M6.962 7.68c.754 0 1.337.549 1.405 1.2c.069.583-.171 1.097-.822 1.406c-.343.171-.48.172-.549.069c-.034-.069 0-.137.069-.206c.617-.514.617-.926.548-1.508c-.034-.378-.308-.618-.583-.618c-1.2 0-2.914 2.674-2.674 4.629c.103.754.549 1.646 1.509 1.646c.308 0 .65-.103.96-.24c.5-.264.799-.47 1.097-.8c-.073-.885.704-2.046 1.851-2.046c.515 0 .926.205.96.583c.068.514-.377.582-.514.582s-.378-.034-.378-.17c-.034-.138.309-.07.275-.378c-.035-.206-.24-.274-.446-.274c-.72 0-1.131.994-1.029 1.611c.035.275.172.549.447.549c.205 0 .514-.31.617-.755c.068-.308.343-.514.583-.514c.102 0 .17.034.205.171v.138c-.034.137-.137.548-.102.651c0 .069.034.171.17.171c.092 0 .436-.18.777-.459c.117-.59.253-1.298.253-1.357c.034-.24.137-.48.617-.48c.103 0 .171.034.205.171v.138l-.136.617c.445-.583 1.097-.994 1.508-.994c.172 0 .309.102.309.274c0 .103 0 .274-.069.446c-.137.377-.309.96-.412 1.474c0 .137.035.274.207.274s.685-.206 1.096-.754l.007-.004c-.002-.068-.007-.134-.007-.202c0-.411.035-.754.104-.994c.068-.274.411-.514.617-.514c.103 0 .205.069.205.171c0 .035 0 .103-.034.137c-.137.446-.24.857-.24 1.269c0 .24.034.582.102.788c0 .034.035.069.07.069c.068 0 .548-.445.89-1.028c-.308-.206-.48-.549-.48-.96c0-.72.446-1.097.858-1.097c.343 0 .617.24.617.72c0 .308-.103.65-.274.96h.102a.77.77 0 0 0 .584-.24a.3.3 0 0 1 .134-.117c.335-.425.83-.74 1.41-.74c.48 0 .924.205.959.582c.068.515-.378.618-.515.618l-.002-.002c-.138 0-.377-.035-.377-.172s.309-.068.274-.376c-.034-.206-.24-.275-.446-.275c-.686 0-1.13.891-1.028 1.611c.034.275.171.583.445.583c.206 0 .515-.308.652-.754c.068-.274.343-.514.583-.514c.103 0 .17.034.205.171c0 .069 0 .206-.137.652c-.17.308-.171.48-.137.617c.034.274.171.48.309.583c.034.034.068.102.068.102c0 .069-.034.138-.137.138c-.034 0-.068 0-.103-.035c-.514-.205-.72-.548-.789-.891c-.205.24-.445.377-.72.377c-.445 0-.89-.411-.96-.926a1.6 1.6 0 0 1 .075-.649c-.203.13-.422.203-.623.203h-.17c-.447.652-.927 1.098-1.27 1.303a.9.9 0 0 1-.377.104c-.068 0-.171-.035-.205-.104c-.095-.152-.156-.392-.193-.667c-.481.527-1.145.805-1.453.805c-.343 0-.548-.206-.582-.55v-.376c.102-.754.377-1.2.377-1.337a.074.074 0 0 0-.069-.07c-.24 0-1.028.824-1.166 1.373l-.103.445c-.068.309-.377.515-.582.515c-.103 0-.172-.035-.206-.172v-.137l.046-.233c-.435.31-.87.508-1.075.508c-.308 0-.48-.172-.514-.412c-.206.274-.445.412-.754.412c-.352 0-.696-.24-.862-.593c-.244.275-.523.553-.852.764c-.48.309-1.028.549-1.68.549c-.582 0-1.097-.309-1.371-.583c-.412-.377-.651-.96-.686-1.509c-.205-1.68.823-3.84 2.4-4.8c.378-.205.755-.343 1.132-.343m9.77 3.291c-.104 0-.172.172-.172.343c0 .274.137.583.309.755a1.7 1.7 0 0 0 .102-.583c0-.343-.137-.515-.24-.515z\"/></svg>"], ["GitHub", "<svg aria-hidden=\"true\" focusable=\"false\" fill=\"#F0F0F2\" fill-rule=\"evenodd\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z\"></path></svg>"], ["Vercel", "<svg aria-hidden=\"true\" focusable=\"false\" fill=\"#F0F0F2\" fill-rule=\"evenodd\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 0l12 20.785H0L12 0z\"></path></svg>"], ["Supabase", "<svg aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 263\"><defs><linearGradient id=\"SVGMPst3dYn\" x1=\"20.862%\" x2=\"63.426%\" y1=\"20.687%\" y2=\"44.071%\"><stop offset=\"0%\" stop-color=\"#249361\"/><stop offset=\"100%\" stop-color=\"#3ecf8e\"/></linearGradient><linearGradient id=\"SVGNaiFRdXR\" x1=\"1.991%\" x2=\"21.403%\" y1=\"-13.158%\" y2=\"34.708%\"><stop offset=\"0%\"/><stop offset=\"100%\" stop-opacity=\"0\"/></linearGradient></defs><path fill=\"url(#SVGMPst3dYn)\" d=\"M149.602 258.579c-6.718 8.46-20.338 3.824-20.5-6.977l-2.367-157.984h106.229c19.24 0 29.971 22.223 18.007 37.292z\"/><path fill=\"url(#SVGNaiFRdXR)\" fill-opacity=\".2\" d=\"M149.602 258.579c-6.718 8.46-20.338 3.824-20.5-6.977l-2.367-157.984h106.229c19.24 0 29.971 22.223 18.007 37.292z\"/><path fill=\"#3ecf8e\" d=\"M106.399 4.37c6.717-8.461 20.338-3.826 20.5 6.976l1.037 157.984H23.037c-19.241 0-29.973-22.223-18.008-37.292z\"/></svg>"], ["OpenClaw", "<svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 2.568c-6.33 0-9.495 5.275-9.495 9.495 0 4.22 3.165 8.44 6.33 9.494v2.11h2.11v-2.11s1.055.422 2.11 0v2.11h2.11v-2.11c3.165-1.055 6.33-5.274 6.33-9.494S18.33 2.568 12 2.568z\" fill=\"url(#lobe-icons-open-claw-0-_R_0_)\"></path><path d=\"M3.56 9.953C.396 8.898-.66 11.008.396 13.118c1.055 2.11 3.164 1.055 4.22-1.055.632-1.477 0-2.11-1.056-2.11z\" fill=\"url(#lobe-icons-open-claw-1-_R_0_)\"></path><path d=\"M20.44 9.953c3.164-1.055 4.22 1.055 3.164 3.165-1.055 2.11-3.164 1.055-4.22-1.055-.632-1.477 0-2.11 1.056-2.11z\" fill=\"url(#lobe-icons-open-claw-2-_R_0_)\"></path><path d=\"M5.507 1.875c.476-.285 1.036-.233 1.615.037.577.27 1.223.774 1.937 1.488a.316.316 0 01-.447.447c-.693-.693-1.279-1.138-1.757-1.361-.475-.222-.795-.205-1.022-.069a.317.317 0 01-.326-.542zM16.877 1.913c.58-.27 1.14-.323 1.616-.038a.317.317 0 01-.326.542c-.227-.136-.547-.153-1.022.069-.478.223-1.064.668-1.756 1.361a.316.316 0 11-.448-.447c.714-.714 1.36-1.218 1.936-1.487z\" fill=\"#FF4D4D\"></path><path d=\"M8.835 9.109a1.266 1.266 0 100-2.532 1.266 1.266 0 000 2.532zM15.165 9.109a1.266 1.266 0 100-2.532 1.266 1.266 0 000 2.532z\" fill=\"#050810\"></path><path d=\"M9.046 8.16a.527.527 0 100-1.056.527.527 0 000 1.055zM15.376 8.16a.527.527 0 100-1.055.527.527 0 000 1.054z\" fill=\"#00E5CC\"></path><defs><linearGradient gradientUnits=\"userSpaceOnUse\" id=\"lobe-icons-open-claw-0-_R_0_\" x1=\"-.659\" x2=\"27.023\" y1=\".458\" y2=\"22.855\"><stop stop-color=\"#FF4D4D\"></stop><stop offset=\"1\" stop-color=\"#991B1B\"></stop></linearGradient><linearGradient gradientUnits=\"userSpaceOnUse\" id=\"lobe-icons-open-claw-1-_R_0_\" x1=\"0\" x2=\"4.311\" y1=\"9.672\" y2=\"14.949\"><stop stop-color=\"#FF4D4D\"></stop><stop offset=\"1\" stop-color=\"#991B1B\"></stop></linearGradient><linearGradient gradientUnits=\"userSpaceOnUse\" id=\"lobe-icons-open-claw-2-_R_0_\" x1=\"19.385\" x2=\"24.399\" y1=\"9.953\" y2=\"14.462\"><stop stop-color=\"#FF4D4D\"></stop><stop offset=\"1\" stop-color=\"#991B1B\"></stop></linearGradient></defs></svg>"], ["Vapi", "<svg fill=\"#F0F0F2\" aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 163\"><path d=\"M105.353 77.064c13.224 6.78 28.266 3.32 37.838-8.038a688 688 0 0 0 17.807-22.213a30.56 30.56 0 0 1 24.145-11.973a29.9 29.9 0 0 1 27.743 18.74l42.998 106.879c.562 1.402-1.032 2.712-2.256 1.832c-12.88-9.208-52.622-37.044-82.82-51.875c-12.952-6.35-27.55-3.3-36.732 7.82c-8.077 9.79-16.935 21.815-23.391 30.832a31.49 31.49 0 0 1-25.547 13.27a30.76 30.76 0 0 1-28.53-19.303L.116 2.135C-.48.648 1.359-.681 2.55.397C17.976 14.406 66.404 57.1 105.353 77.064\"/></svg>"], ["Higgsfield", "<svg aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#F0F0F2\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2.5\" y=\"5\" width=\"15\" height=\"14\" rx=\"2.5\"/><path d=\"M17.5 10l4-2.5v9l-4-2.5\"/><path d=\"M8 9.2l.9 2 2 .9-2 .9-.9 2-.9-2-2-.9 2-.9z\" fill=\"#E8F048\" stroke=\"#E8F048\" stroke-width=\"1\"/></svg>"], ["Google Flow", "<svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M23 12.245c0-.905-.075-1.565-.236-2.25h-10.54v4.083h6.186c-.124 1.014-.797 2.542-2.294 3.569l-.021.136 3.332 2.53.23.022C21.779 18.417 23 15.593 23 12.245z\" fill=\"#4285F4\"></path><path d=\"M12.225 23c3.03 0 5.574-.978 7.433-2.665l-3.542-2.688c-.948.648-2.22 1.1-3.891 1.1a6.745 6.745 0 01-6.386-4.572l-.132.011-3.465 2.628-.045.124C4.043 20.531 7.835 23 12.225 23z\" fill=\"#34A853\"></path><path d=\"M5.84 14.175A6.65 6.65 0 015.463 12c0-.758.138-1.491.361-2.175l-.006-.147-3.508-2.67-.115.054A10.831 10.831 0 001 12c0 1.772.436 3.447 1.197 4.938l3.642-2.763z\" fill=\"#FBBC05\"></path><path d=\"M12.225 5.253c2.108 0 3.529.892 4.34 1.638l3.167-3.031C17.787 2.088 15.255 1 12.225 1 7.834 1 4.043 3.469 2.197 7.062l3.63 2.763a6.77 6.77 0 016.398-4.572z\" fill=\"#EB4335\"></path></svg>"], ["Make.com", "<svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M6.989 4.036L.062 17.818a.577.577 0 00.257.774l3.733 1.876a.577.577 0 00.775-.256L11.753 6.43a.577.577 0 00-.257-.775L7.763 3.78a.575.575 0 00-.774.257z\" fill=\"url(#lobe-icons-make-0-_R_0_)\"></path><path d=\"M19.245 3.832h4.179c.318 0 .577.26.577.577v15.425a.578.578 0 01-.577.578h-4.179a.578.578 0 01-.577-.578V4.41c0-.318.259-.577.577-.577z\" fill=\"url(#lobe-icons-make-1-_R_0_)\"></path><path d=\"M12.815 4.085L9.85 19.108a.576.576 0 00.453.677l4.095.826c.314.063.62-.14.681-.454l2.964-15.022a.577.577 0 00-.453-.677l-4.096-.827a.577.577 0 00-.68.454z\" fill=\"url(#lobe-icons-make-2-_R_0_)\"></path><defs><linearGradient gradientUnits=\"userSpaceOnUse\" id=\"lobe-icons-make-0-_R_0_\" x1=\"1.5\" x2=\"12\" y1=\"19.5\" y2=\"0\"><stop stop-color=\"#F0F\"></stop><stop offset=\".17\" stop-color=\"#E90CF9\"></stop><stop offset=\".54\" stop-color=\"#C023ED\"></stop><stop offset=\".73\" stop-color=\"#B02DE9\"></stop><stop offset=\"1\" stop-color=\"#B02DE9\"></stop></linearGradient><linearGradient gradientUnits=\"userSpaceOnUse\" id=\"lobe-icons-make-1-_R_0_\" x1=\"0\" x2=\"24\" y1=\"24\" y2=\"0\"><stop stop-color=\"#B02DE9\"></stop><stop offset=\".02\" stop-color=\"#B02DE9\"></stop><stop offset=\".8\" stop-color=\"#6D00CC\"></stop><stop offset=\"1\" stop-color=\"#6D00CC\"></stop></linearGradient><linearGradient gradientUnits=\"userSpaceOnUse\" id=\"lobe-icons-make-2-_R_0_\" x1=\"0\" x2=\"24\" y1=\"24\" y2=\"0\"><stop stop-color=\"#F0F\"></stop><stop offset=\".02\" stop-color=\"#F0F\"></stop><stop offset=\".09\" stop-color=\"#E90CF9\"></stop><stop offset=\".23\" stop-color=\"#C023ED\"></stop><stop offset=\".3\" stop-color=\"#B02DE9\"></stop><stop offset=\".42\" stop-color=\"#A42BE3\"></stop><stop offset=\".63\" stop-color=\"#8626D5\"></stop><stop offset=\".85\" stop-color=\"#6021C3\"></stop><stop offset=\"1\" stop-color=\"#6021C3\"></stop></linearGradient></defs></svg>"], ["n8n", "<svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M24 8.4c0 1.325-1.102 2.4-2.462 2.4-1.146 0-2.11-.765-2.384-1.8h-3.436c-.602 0-1.115.424-1.214 1.003l-.101.592a2.38 2.38 0 01-.8 1.405c.412.354.704.844.8 1.405l.1.592A1.222 1.222 0 0015.719 15h.975c.273-1.035 1.237-1.8 2.384-1.8 1.36 0 2.461 1.075 2.461 2.4S20.436 18 19.078 18c-1.147 0-2.11-.765-2.384-1.8h-.975c-1.204 0-2.23-.848-2.428-2.005l-.101-.592a1.222 1.222 0 00-1.214-1.003H10.97c-.308.984-1.246 1.7-2.356 1.7-1.11 0-2.048-.716-2.355-1.7H4.817c-.308.984-1.246 1.7-2.355 1.7C1.102 14.3 0 13.225 0 11.9s1.102-2.4 2.462-2.4c1.183 0 2.172.815 2.408 1.9h1.337c.236-1.085 1.225-1.9 2.408-1.9 1.184 0 2.172.815 2.408 1.9h.952c.601 0 1.115-.424 1.213-1.003l.102-.592c.198-1.157 1.225-2.005 2.428-2.005h3.436c.274-1.035 1.238-1.8 2.384-1.8C22.898 6 24 7.075 24 8.4zm-1.23 0c0 .663-.552 1.2-1.232 1.2-.68 0-1.23-.537-1.23-1.2 0-.663.55-1.2 1.23-1.2.68 0 1.231.537 1.231 1.2zM2.461 13.1c.68 0 1.23-.537 1.23-1.2 0-.663-.55-1.2-1.23-1.2-.68 0-1.231.537-1.231 1.2 0 .663.55 1.2 1.23 1.2zm6.153 0c.68 0 1.231-.537 1.231-1.2 0-.663-.55-1.2-1.23-1.2-.68 0-1.231.537-1.231 1.2 0 .663.55 1.2 1.23 1.2zm10.462 3.7c.68 0 1.23-.537 1.23-1.2 0-.663-.55-1.2-1.23-1.2-.68 0-1.23.537-1.23 1.2 0 .663.55 1.2 1.23 1.2z\" fill=\"#EA4B71\" fill-rule=\"evenodd\"></path></svg>"], ["Firecrawl", "<svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M18.183 7.67c-.939.278-1.647.905-2.166 1.586-.11.146-.343.036-.299-.143.993-4.058-.318-7.432-4.407-9.092a.272.272 0 00-.368.317C12.803 7.76 4.98 7.135 5.969 15.55a.17.17 0 01-.266.159c-.37-.265-.784-.817-1.068-1.205a.17.17 0 00-.302.054A8.631 8.631 0 004 16.9a8.43 8.43 0 003.843 7.07c.133.086.303-.038.258-.189a4.533 4.533 0 01-.133-2.041c.097-.637.32-1.244.694-1.797 1.283-1.914 3.854-3.763 3.443-6.273-.026-.16.162-.264.281-.155 1.812 1.645 2.17 3.858 1.873 5.844-.026.172.192.264.302.129.277-.345.615-.647.983-.875a.17.17 0 01.25.088c.204.592.508 1.148.796 1.704a4.528 4.528 0 01.307 3.375.17.17 0 00.257.192A8.43 8.43 0 0021 16.9a8.746 8.746 0 00-.524-2.98c-.718-1.982-2.54-3.47-2.08-6.053a.17.17 0 00-.213-.195z\" fill=\"#ff4d00\"></path></svg>"], ["Apify", "<svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 256 256\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n<path d=\"M145.499 8.91699H243.474C245.467 8.91699 247.083 10.5326 247.083 12.5256V162.255C247.083 165.841 242.418 167.232 240.455 164.231L142.48 14.5014C140.909 12.1014 142.631 8.91699 145.499 8.91699Z\" fill=\"#246DFF\"/>\n<path d=\"M110.501 8.91699H12.526C10.5331 8.91699 8.91748 10.5326 8.91748 12.5256V162.255C8.91748 165.841 13.5819 167.232 15.5456 164.231L113.52 14.5014C115.091 12.1014 113.369 8.91699 110.501 8.91699Z\" fill=\"#20A34E\"/>\n<path d=\"M126.322 128.795L15.0222 240.932C12.7621 243.209 14.375 247.082 17.5834 247.082H238.508C241.704 247.082 243.322 243.236 241.089 240.951L131.463 128.815C130.055 127.375 127.741 127.366 126.322 128.795Z\" fill=\"#F86606\"/>\n</svg>"], ["Google Sheets", "<svg aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path fill=\"#34A853\" d=\"M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6zm1.363 10.636h-3.41v1.91h3.41zm0 3.273h-3.41v1.91h3.41zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z\"/></svg>"]]};
+  /* ── Tools: official logos where we have them, plain icons for the rest ── */
+  const LOGOS = {"core": [["Claude", "<svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z\" fill=\"#D97757\" fill-rule=\"nonzero\"></path></svg>"], ["Claude Code", "<svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path clip-rule=\"evenodd\" d=\"M20.998 10.949H24v3.102h-3v3.028h-1.487V20H18v-2.921h-1.487V20H15v-2.921H9V20H7.488v-2.921H6V20H4.487v-2.921H3V14.05H0V10.95h3V5h17.998v5.949zM6 10.949h1.488V8.102H6v2.847zm10.51 0H18V8.102h-1.49v2.847z\" fill=\"#D97757\" fill-rule=\"evenodd\"></path></svg>"], ["Cowork", "<svg aria-hidden=\"true\" focusable=\"false\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M4.709 15.955l4.72-2.647.08-.23-.08-.128H9.2l-.79-.048-2.698-.073-2.339-.097-2.266-.122-.571-.121L0 11.784l.055-.352.48-.321.686.06 1.52.103 2.278.158 1.652.097 2.449.255h.389l.055-.157-.134-.098-.103-.097-2.358-1.596-2.552-1.688-1.336-.972-.724-.491-.364-.462-.158-1.008.656-.722.881.06.225.061.893.686 1.908 1.476 2.491 1.833.365.304.145-.103.019-.073-.164-.274-1.355-2.446-1.446-2.49-.644-1.032-.17-.619a2.97 2.97 0 01-.104-.729L6.283.134 6.696 0l.996.134.42.364.62 1.414 1.002 2.229 1.555 3.03.456.898.243.832.091.255h.158V9.01l.128-1.706.237-2.095.23-2.695.08-.76.376-.91.747-.492.584.28.48.685-.067.444-.286 1.851-.559 2.903-.364 1.942h.212l.243-.242.985-1.306 1.652-2.064.73-.82.85-.904.547-.431h1.033l.76 1.129-.34 1.166-1.064 1.347-.881 1.142-1.264 1.7-.79 1.36.073.11.188-.02 2.856-.606 1.543-.28 1.841-.315.833.388.091.395-.328.807-1.969.486-2.309.462-3.439.813-.042.03.049.061 1.549.146.662.036h1.622l3.02.225.79.522.474.638-.079.485-1.215.62-1.64-.389-3.829-.91-1.312-.329h-.182v.11l1.093 1.068 2.006 1.81 2.509 2.33.127.578-.322.455-.34-.049-2.205-1.657-.851-.747-1.926-1.62h-.128v.17l.444.649 2.345 3.521.122 1.08-.17.353-.608.213-.668-.122-1.374-1.925-1.415-2.167-1.143-1.943-.14.08-.674 7.254-.316.37-.729.28-.607-.461-.322-.747.322-1.476.389-1.924.315-1.53.286-1.9.17-.632-.012-.042-.14.018-1.434 1.967-2.18 2.945-1.726 1.845-.414.164-.717-.37.067-.662.401-.589 2.388-3.036 1.44-1.882.93-1.086-.006-.158h-.055L4.132 18.56l-1.13.146-.487-.456.061-.746.231-.243 1.908-1.312-.006.006z\" fill=\"#D97757\" fill-rule=\"nonzero\"></path></svg>"], ["Claude in Chrome", "<svg aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 256 256\"><path fill=\"#fff\" d=\"M128.003 199.216c39.335 0 71.221-31.888 71.221-71.223S167.338 56.77 128.003 56.77S56.78 88.658 56.78 127.993s31.887 71.223 71.222 71.223\"/><path fill=\"#229342\" d=\"M35.89 92.997Q27.92 79.192 17.154 64.02a127.98 127.98 0 0 0 110.857 191.981q17.671-24.785 23.996-35.74q12.148-21.042 31.423-60.251v-.015a63.993 63.993 0 0 1-110.857.017Q46.395 111.19 35.89 92.998\"/><path fill=\"#fbc116\" d=\"M128.008 255.996A127.97 127.97 0 0 0 256 127.997A128 128 0 0 0 238.837 64q-36.372-3.585-53.686-3.585q-19.632 0-57.152 3.585l-.014.01a63.99 63.99 0 0 1 55.444 31.987a63.99 63.99 0 0 1-.001 64.01z\"/><path fill=\"#1a73e8\" d=\"M128.003 178.677c27.984 0 50.669-22.685 50.669-50.67s-22.685-50.67-50.67-50.67c-27.983 0-50.669 22.686-50.669 50.67s22.686 50.67 50.67 50.67\"/><path fill=\"#e33b2e\" d=\"M128.003 64.004H238.84a127.973 127.973 0 0 0-221.685.015l55.419 95.99l.015.008a63.993 63.993 0 0 1 55.415-96.014z\"/></svg>"], ["Connectors (MCP)", "<svg aria-hidden=\"true\" focusable=\"false\" fill=\"#F0F0F2\" fill-rule=\"evenodd\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M15.688 2.343a2.588 2.588 0 00-3.61 0l-9.626 9.44a.863.863 0 01-1.203 0 .823.823 0 010-1.18l9.626-9.44a4.313 4.313 0 016.016 0 4.116 4.116 0 011.204 3.54 4.3 4.3 0 013.609 1.18l.05.05a4.115 4.115 0 010 5.9l-8.706 8.537a.274.274 0 000 .393l1.788 1.754a.823.823 0 010 1.18.863.863 0 01-1.203 0l-1.788-1.753a1.92 1.92 0 010-2.754l8.706-8.538a2.47 2.47 0 000-3.54l-.05-.049a2.588 2.588 0 00-3.607-.003l-7.172 7.034-.002.002-.098.097a.863.863 0 01-1.204 0 .823.823 0 010-1.18l7.273-7.133a2.47 2.47 0 00-.003-3.537z\"></path><path d=\"M14.485 4.703a.823.823 0 000-1.18.863.863 0 00-1.204 0l-7.119 6.982a4.115 4.115 0 000 5.9 4.314 4.314 0 006.016 0l7.12-6.982a.823.823 0 000-1.18.863.863 0 00-1.204 0l-7.119 6.982a2.588 2.588 0 01-3.61 0 2.47 2.47 0 010-3.54l7.12-6.982z\"></path></svg>"]], "tools": [["Canva", "<svg aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path fill=\"#00C4CC\" d=\"M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12s12-5.373 12-12S18.627 0 12 0M6.962 7.68c.754 0 1.337.549 1.405 1.2c.069.583-.171 1.097-.822 1.406c-.343.171-.48.172-.549.069c-.034-.069 0-.137.069-.206c.617-.514.617-.926.548-1.508c-.034-.378-.308-.618-.583-.618c-1.2 0-2.914 2.674-2.674 4.629c.103.754.549 1.646 1.509 1.646c.308 0 .65-.103.96-.24c.5-.264.799-.47 1.097-.8c-.073-.885.704-2.046 1.851-2.046c.515 0 .926.205.96.583c.068.514-.377.582-.514.582s-.378-.034-.378-.17c-.034-.138.309-.07.275-.378c-.035-.206-.24-.274-.446-.274c-.72 0-1.131.994-1.029 1.611c.035.275.172.549.447.549c.205 0 .514-.31.617-.755c.068-.308.343-.514.583-.514c.102 0 .17.034.205.171v.138c-.034.137-.137.548-.102.651c0 .069.034.171.17.171c.092 0 .436-.18.777-.459c.117-.59.253-1.298.253-1.357c.034-.24.137-.48.617-.48c.103 0 .171.034.205.171v.138l-.136.617c.445-.583 1.097-.994 1.508-.994c.172 0 .309.102.309.274c0 .103 0 .274-.069.446c-.137.377-.309.96-.412 1.474c0 .137.035.274.207.274s.685-.206 1.096-.754l.007-.004c-.002-.068-.007-.134-.007-.202c0-.411.035-.754.104-.994c.068-.274.411-.514.617-.514c.103 0 .205.069.205.171c0 .035 0 .103-.034.137c-.137.446-.24.857-.24 1.269c0 .24.034.582.102.788c0 .034.035.069.07.069c.068 0 .548-.445.89-1.028c-.308-.206-.48-.549-.48-.96c0-.72.446-1.097.858-1.097c.343 0 .617.24.617.72c0 .308-.103.65-.274.96h.102a.77.77 0 0 0 .584-.24a.3.3 0 0 1 .134-.117c.335-.425.83-.74 1.41-.74c.48 0 .924.205.959.582c.068.515-.378.618-.515.618l-.002-.002c-.138 0-.377-.035-.377-.172s.309-.068.274-.376c-.034-.206-.24-.275-.446-.275c-.686 0-1.13.891-1.028 1.611c.034.275.171.583.445.583c.206 0 .515-.308.652-.754c.068-.274.343-.514.583-.514c.103 0 .17.034.205.171c0 .069 0 .206-.137.652c-.17.308-.171.48-.137.617c.034.274.171.48.309.583c.034.034.068.102.068.102c0 .069-.034.138-.137.138c-.034 0-.068 0-.103-.035c-.514-.205-.72-.548-.789-.891c-.205.24-.445.377-.72.377c-.445 0-.89-.411-.96-.926a1.6 1.6 0 0 1 .075-.649c-.203.13-.422.203-.623.203h-.17c-.447.652-.927 1.098-1.27 1.303a.9.9 0 0 1-.377.104c-.068 0-.171-.035-.205-.104c-.095-.152-.156-.392-.193-.667c-.481.527-1.145.805-1.453.805c-.343 0-.548-.206-.582-.55v-.376c.102-.754.377-1.2.377-1.337a.074.074 0 0 0-.069-.07c-.24 0-1.028.824-1.166 1.373l-.103.445c-.068.309-.377.515-.582.515c-.103 0-.172-.035-.206-.172v-.137l.046-.233c-.435.31-.87.508-1.075.508c-.308 0-.48-.172-.514-.412c-.206.274-.445.412-.754.412c-.352 0-.696-.24-.862-.593c-.244.275-.523.553-.852.764c-.48.309-1.028.549-1.68.549c-.582 0-1.097-.309-1.371-.583c-.412-.377-.651-.96-.686-1.509c-.205-1.68.823-3.84 2.4-4.8c.378-.205.755-.343 1.132-.343m9.77 3.291c-.104 0-.172.172-.172.343c0 .274.137.583.309.755a1.7 1.7 0 0 0 .102-.583c0-.343-.137-.515-.24-.515z\"/></svg>"], ["GitHub", "<svg aria-hidden=\"true\" focusable=\"false\" fill=\"#F0F0F2\" fill-rule=\"evenodd\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 0c6.63 0 12 5.276 12 11.79-.001 5.067-3.29 9.567-8.175 11.187-.6.118-.825-.25-.825-.56 0-.398.015-1.665.015-3.242 0-1.105-.375-1.813-.81-2.181 2.67-.295 5.475-1.297 5.475-5.822 0-1.297-.465-2.344-1.23-3.169.12-.295.54-1.503-.12-3.125 0 0-1.005-.324-3.3 1.209a11.32 11.32 0 00-3-.398c-1.02 0-2.04.133-3 .398-2.295-1.518-3.3-1.209-3.3-1.209-.66 1.622-.24 2.83-.12 3.125-.765.825-1.23 1.887-1.23 3.169 0 4.51 2.79 5.527 5.46 5.822-.345.294-.66.81-.765 1.577-.69.31-2.415.81-3.495-.973-.225-.354-.9-1.223-1.845-1.209-1.005.015-.405.56.015.781.51.28 1.095 1.327 1.23 1.666.24.663 1.02 1.93 4.035 1.385 0 .988.015 1.916.015 2.196 0 .31-.225.664-.825.56C3.303 21.374-.003 16.867 0 11.791 0 5.276 5.37 0 12 0z\"></path></svg>"], ["Vercel", "<svg aria-hidden=\"true\" focusable=\"false\" fill=\"#F0F0F2\" fill-rule=\"evenodd\" viewBox=\"0 0 24 24\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 0l12 20.785H0L12 0z\"></path></svg>"], ["Google Sheets", "<svg aria-hidden=\"true\" focusable=\"false\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\"><path fill=\"#34A853\" d=\"M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6zm1.363 10.636h-3.41v1.91h3.41zm0 3.273h-3.41v1.91h3.41zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z\"/></svg>"]]};
+
   const tile = ([name, svg], core) => `<div class="ltile${core ? ' core' : ''}"><span class="lg">${svg}</span>${name}</div>`;
   document.getElementById('coreRow').innerHTML = LOGOS.core.map(t => tile(t, true)).join('');
-  const toolTiles = LOGOS.tools.map(t => tile(t, false)).join('');
+
+  const ICONS = {
+    chat: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
+    voice: '<line x1="4" y1="10" x2="4" y2="14"/><line x1="8" y1="7" x2="8" y2="17"/><line x1="12" y1="4" x2="12" y2="20"/><line x1="16" y1="7" x2="16" y2="17"/><line x1="20" y1="10" x2="20" y2="14"/>',
+    ads: '<path d="M3 11l18-8v18l-18-8z"/><path d="M7 13v5a2 2 0 0 0 4 0v-3"/>',
+    search: '<circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>',
+    shop: '<path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/>',
+    mail: '<rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/>',
+    folder: '<path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/>',
+    calendar: '<rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>',
+    doc: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/>',
+    camera: '<path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/>'
+  };
+  const icon = p => `<svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+  /* [tool name, plain icon]. No icon means the logo above is used. */
+  const TOOL_TILES = [
+    ['ChatGPT', 'chat'], ['Canva'], ['ElevenLabs', 'voice'], ['GitHub'], ['Meta Ads', 'ads'], ['Vercel'],
+    ['Google Ads', 'search'], ['Shopify', 'shop'], ['Google Sheets'], ['Gmail', 'mail'], ['Google Drive', 'folder'],
+    ['Google Calendar', 'calendar'], ['Notion', 'doc'], ['Instagram', 'camera']
+  ];
+  const toolTiles = TOOL_TILES.map(([name, ic]) => {
+    if (ic) return `<div class="ltile gen"><span class="lg">${icon(ICONS[ic])}</span>${name}</div>`;
+    const t = LOGOS.tools.find(x => x[0] === name);
+    return t ? tile(t, false) : '';
+  }).join('');
   document.getElementById('toolsTrack').innerHTML = toolTiles + toolTiles;
 
-  /* ── Schedule (from the Program Overview) ── */
+  /* ── Claude Startups partner mark ── */
+  const claudeMark = (LOGOS.core.find(t => t[0] === 'Claude') || ['', ''])[1];
+  const partnerMark = PARTNER_BADGE_IMG ? `<img src="${PARTNER_BADGE_IMG}" alt="Claude Startups program partner badge">` : claudeMark;
+  document.querySelectorAll('[data-partner-logo]').forEach(el => el.innerHTML = partnerMark);
+
+  /* ── Curriculum: 10 sessions over 5 weeks ── */
   const WEEKS = [
-    { id: 'w1', num: '01', label: 'week 01', phase: 'basics', focus: 'Lock your build. Learn how Claude really thinks.', sessions: [
-      { n: '01', kind: 'basics', title: 'Lock your build + the real story of AI',
-        theory: 'From 1950s symbolic AI, through two AI winters, to the 2017 Transformer paper and the 2022 breakthrough. What generative AI actually is, and why it all arrived at once.',
-        build: 'Pick and lock one real AI build for your role: a campaign engine, a forecasting co-pilot, a pipeline accelerator or an internal tool. Live capability test, and your Claude account set up.',
-        tools: ['Claude'] },
-      { n: '02', kind: 'basics', title: 'How Claude thinks + your AI Advisory Board',
-        theory: 'Tokens, context windows, and why hallucination is a predictable mechanism, not "lying". What sets Claude\'s reasoning and writing apart.',
-        build: 'Build a panel of expert personas inside Claude (a sceptical investor, a CFO, a customer, a growth hacker) that debate your real business decision. Plus your first connectors.',
-        tools: ['Claude', 'Custom instructions', 'Figma connector', 'Canva connector'] }
+    { id: 'w1', num: '01', label: 'week 01', phase: 'basics', focus: `Where AI comes from. How Claude thinks.`, sessions: [
+      { n: '01', kind: 'basics', title: `Where AI really comes from`, tag: `How we got here, what AI actually is, and meet Claude.`,
+        learn: [`The AI timeline, from Deep Blue (1997) to ChatGPT and Claude`,
+                `The AI race: Google's "Code Red", Microsoft's $13B bet, 100M users in 2 months`,
+                `Algorithms, data and compute: why AI happened now, and why it runs on GPUs`,
+                `What an LLM is, and open-source vs paid models`,
+                `Meet Claude: how it's trained, and when to use Opus, Sonnet or Haiku`,
+                `From AI that answers to AI that acts, plus SEO, AEO and AIO`],
+        out: `A clear map of AI and a 5-prompt starter kit.`,
+        tools: ['Claude', 'Opus · Sonnet · Haiku'] },
+      { n: '02', kind: 'basics', title: `How Claude actually thinks`, tag: `Four mechanics behind most AI mistakes, then a real brand Project.`,
+        learn: [`Tokens: how Claude writes, one small piece at a time`,
+                `Positive prompts: say what to do, not what to avoid`,
+                `The context window, and 3 kinds of memory: Chat, Project, Memory`,
+                `Why AI makes things up: 4 danger zones and 5 fixes`,
+                `Why AI agrees with you, and how to make it argue back`,
+                `Live: build a Claude Project for a sample D2C brand (Snitch), files and all`],
+        out: `Your own brand Project, plus a 30-day content plan built from your files.`,
+        tools: ['Claude Projects', 'Memory', 'Web search'] }
     ]},
-    { id: 'w2', num: '02', label: 'week 02', phase: 'basics', focus: 'Master the Claude toolkit. Then a checkpoint.', sessions: [
-      { n: '03', kind: 'basics', title: 'Claude Mastery: Projects, Artifacts, Skills, Excel, PowerPoint & Chrome',
-        theory: 'Why context beats a cleverer prompt, how Claude goes from chat answers to live, editable tools, and when you need prompting vs RAG vs fine-tuning (hint: rarely the last one).',
-        build: 'Load your real business data into a Claude Project, build your first working Artifact and Skill, and turn your build into a live Excel model or PowerPoint deck.',
-        tools: ['Projects', 'Artifacts', 'Skills', 'Claude for Excel', 'Claude for PowerPoint', 'Claude in Chrome'] },
-      { n: '✓', kind: 'live', title: 'Basics checkpoint (doubt-clearing session)',
-        build: 'Nothing advanced starts until your foundation is solid. Open Q&A and 1:1 troubleshooting on Sessions 1 to 3.' }
+    { id: 'w2', num: '02', label: 'week 02', phase: 'basics', focus: `Teach Claude your way. Then let it act.`, sessions: [
+      { n: '03', kind: 'basics', title: `Skills & Artifacts`, tag: `From asking for answers to building systems that keep working after the chat ends.`,
+        learn: [`The 5 levels of using Claude: Chat, Project, Skill, Artifact, Claude Code`,
+                `Skills: teach Claude a job once, get it done your way every time`,
+                `Artifacts: docs, decks, pages and tools that live outside the chat`,
+                `Which feature, when: Chat, Project, Skill or Artifact, with real examples`,
+                `Homework with AI: copy-paste prompts for every exercise`],
+        out: `Your first Skill, a shareable page, a decision map and a prompt kit.`,
+        tools: ['Skills', 'Artifacts', 'Projects'] },
+      { n: '04', kind: 'adv', title: `Claude that acts: Chrome, connectors & Cowork`, tag: `Claude browses the web, works in your apps and runs on a schedule.`,
+        learn: [`Tech words in plain English: APIs, keys, MCP and agents`,
+                `Claude in Chrome: it reads, clicks and fills in forms for you`,
+                `Connectors: Gmail, Calendar, Drive and Notion plugged into Claude`,
+                `Cowork + scheduled tasks: hand off whole tasks and let them run on a timer`,
+                `Agent recipes: ready workflows for your industry`],
+        out: `Your first browser task, 4 apps connected and a task that runs itself.`,
+        tools: ['Claude in Chrome', 'Connectors (MCP)', 'Cowork', 'Scheduled tasks', 'Gmail', 'Google Drive', 'Notion'] }
     ]},
-    { id: 'w3', num: '03', label: 'week 03', phase: 'adv', focus: 'Ship real software. Delegate real work.', sessions: [
-      { n: '04', kind: 'adv', title: 'Vibe coding: ship a real tool with Claude Code',
-        theory: 'What vibe coding actually is, where non-technical builders are shipping real software today, and where it still breaks.',
-        build: 'Use Claude Code to build and ship one working tool or mini-app for your business, live on the web, without writing the code yourself.',
-        tools: ['Claude Code', 'GitHub', 'Vercel'] },
-      { n: '05', kind: 'adv', title: 'Cowork, OpenClaw, voice agents & real automation',
-        theory: 'What "autonomous" really means today, and its limits: cloud agents (Cowork), self-hosted messaging agents that can run on local models, AI voice agents that answer the phone, and how connectors (MCP) and no-code automation tie it all together, plus the real security risks once Claude touches outside data.',
-        build: 'Hand Cowork one recurring job running on a schedule, set up an OpenClaw agent on WhatsApp, wire a simple call flow with an AI voice agent, and build one live automation connecting Claude to your business tools, then run a security check on what it can access and act on.',
-        tools: ['Claude Cowork', 'OpenClaw', 'Local models', 'Vapi', 'Make.com', 'n8n', 'MCP connectors'] }
+    { id: 'w3', num: '03', label: 'week 03', phase: 'adv', focus: `A checkpoint, then real software.`, sessions: [
+      { n: '05', kind: 'live', title: `Doubt session + checkpoint`, tag: `A live catch-up before the build sessions.`,
+        learn: [`Open Q&A on Sessions 1 to 4`,
+                `Bring your Projects, Skills and automations: we fix what broke, live`,
+                `Get your laptop ready for Claude Code in Session 6`],
+        out: `A solid foundation. Nothing advanced starts until it works for you.` },
+      { n: '06', kind: 'adv', title: `Claude Code: build real things`, tag: `You don't need to code. You need to direct.`,
+        learn: [`The stack in plain English: GitHub and Vercel, accounts and key words`,
+                `What Claude Code is, the Code tab and Plan mode`,
+                `Build 1: a D2C landing page from scratch`,
+                `Build 2: a "file robot" that renames and resizes 200 product photos in minutes`,
+                `Deploy: put your site live on the internet, with your own domain`,
+                `Level up: CLAUDE.md, skills and connectors inside Claude Code`],
+        out: `Your D2C landing page, live on a link you can share.`,
+        tools: ['Claude Code', 'GitHub', 'Vercel', 'CLAUDE.md'] }
     ]},
-    { id: 'w4', num: '04', label: 'week 04', phase: 'adv', focus: 'Creative pipelines, data intelligence and AI search visibility.', sessions: [
-      { n: '06', kind: 'adv', title: 'Generative AI: build a creative pipeline',
-        theory: 'Diffusion models explained simply, how image, video and voice generation differ from text, and what\'s real versus hype right now.',
-        build: 'Build a repeatable content engine: one brief turned into image, video, voice and multiple platform formats, on-brand every time.',
-        tools: ['Higgsfield', 'Google Flow (Veo / Imagen)'] },
-      { n: '07', kind: 'adv', title: 'Claude as your analyst + AI search visibility (SEO, GEO & AEO)',
-        theory: 'How AI-assisted web crawling pulls real external data instead of guessing, how Claude\'s code execution runs real computation on it, and how classic search ranking (SEO), direct answers (AEO) and citations inside AI assistants (GEO) differ, plus how the new AI ad platforms work.',
-        build: 'Crawl competitor pricing, leads or market numbers into a live forecasting layer with computed charts and an ROI scorecard for your project. Then check whether AI assistants recommend your business today, and rewrite one real page so it gets cited.',
-        tools: ['Firecrawl', 'Apify', 'Code execution', 'Sheets / Excel', 'AI assistants', 'Schema markup', 'AI ads managers'] }
+    { id: 'w4', num: '04', label: 'week 04', phase: 'adv', focus: `Make the ads. Then run them.`, sessions: [
+      { n: '07', kind: 'adv', title: `Ad variations for images & video`, tag: `One product, many ads.`,
+        learn: [`Why variations win: one product can sell for many reasons`,
+                `What to say: turn customer reviews into angles and hooks`,
+                `Brand setup: Claude + ChatGPT Projects, done once`,
+                `Static ads: from a reference to a prompt to an image`,
+                `Video ads made in ElevenLabs, through Claude`,
+                `Every ad in 4 sizes (9:16, 4:5, 1:1, 16:9), then remix it all in Canva`],
+        out: `Your own ad set, in every size, ready to run in Session 8.`,
+        tools: ['Claude', 'ChatGPT', 'ElevenLabs', 'Canva'] },
+      { n: '08', kind: 'adv', title: `Run ads with Claude: Meta + Google, automated`, tag: `Claude does the work. You make the calls.`,
+        learn: [`The D2C ad loop: plan, launch, watch, fix, scale, refresh`,
+                `Connect Meta, Shopify and Google to Claude`,
+                `Your Ads Brain: your numbers and rules, set once (including break-even ROAS)`,
+                `Launch Meta ads and Google Search ads, built paused so you approve first`,
+                `Watch & fix: a daily check and a simple rulebook`,
+                `Automate: a Monday report and alerts that run on their own`],
+        out: `Live campaigns and a Monday report that lands by itself.`,
+        tools: ['Meta Ads', 'Google Ads', 'Shopify', 'Google Sheets', 'Cowork'] }
     ]},
-    { id: 'w5', num: 'D30', label: 'days 26–30', phase: 'final', focus: 'Build your AI team. Then show it off.', sessions: [
-      { n: '08', kind: 'adv', title: 'Build a multi-agent AI team',
-        theory: 'What multi-agent orchestration really is: specialised agents handing work to each other, instead of one assistant doing everything.',
-        build: 'Orchestrate 2 to 3 Claude agents (a researcher, a drafter, a reviewer) that automate a real multi-step process in your project, end to end.',
-        tools: ['Claude agents', 'Supabase', 'Vercel'] },
-      { n: '★', kind: 'live', title: 'Demo Day',
-        build: 'Your whole build, every layer, presented live to the cohort and mentors. You leave with a 90-day roadmap to keep it growing.' }
+    { id: 'w5', num: '05', label: 'week 05', phase: 'final', focus: `Content that travels. Then Showcase Day.`, sessions: [
+      { n: '09', kind: 'adv', title: `The content masterclass`, tag: `Psychology first, then systems.`,
+        learn: [`Attention: why content is the new distribution`,
+                `The human brain: 12 principles of why people watch`,
+                `Anatomy of a reel: the stop and the stay`,
+                `Hooks: 4 layers, 10 formulas and your own hook bank`,
+                `The algorithm: how Instagram decides who sees your reel`,
+                `Your Claude content team: ideas, scripts, captions, carousels and analysis`],
+        out: `A hook bank, your content-voice skill and 3 reels.`,
+        tools: ['Claude Projects', 'Skills', 'Instagram'] },
+      { n: '10', kind: 'live', title: `Showcase Day`, tag: `Show what you built.`,
+        learn: [`Submit your final project, built on the brief we give you`,
+                `Present it live to the cohort`,
+                `Get feedback from the mentors`],
+        out: `Your finished project, presented live, with feedback on what to build next.` }
     ]}
   ];
   const PHASE = { basics: 'Basics', adv: 'Advanced', final: 'Finale' };
@@ -1078,12 +1538,12 @@
           <div class="session">
             <button class="s-head" aria-expanded="false">
               <span class="s-num ${s.kind}">${s.n}</span>
-              <span class="s-title">${s.title}</span>
+              <span class="s-title">${s.title}<small>${s.tag}</small></span>
               ${chev}
             </button>
             <div class="s-body"><div class="s-inner">
-              ${s.theory ? `<div><h4>The theory</h4><p>${s.theory}</p></div>` : ''}
-              <div class="build"><h4>${s.kind === 'live' ? 'What happens' : 'What you build'}</h4><p>${s.build}</p></div>
+              <div><h4>What you'll learn</h4><ul class="s-list">${s.learn.map(l => `<li>${l}</li>`).join('')}</ul></div>
+              <div class="build"><h4>You walk out with</h4><p>${s.out}</p></div>
               ${s.tools ? `<div><h4>Tools</h4><div class="chips">${s.tools.map(t => `<span>${t}</span>`).join('')}</div></div>` : ''}
             </div></div>
           </div>`).join('')}
@@ -1092,16 +1552,18 @@
 
   /* ── FAQ ── */
   const FAQS = [
-    ['Who is this cohort for?', 'Working professionals and founders in marketing, finance, sales and tech who want Claude doing real work for them, not just answering questions. It isn\'t built for students or first-time AI users.'],
-    ['Is it online or offline?', 'Offline. All 8 sessions, the basics checkpoint and Demo Day happen in person, with the rest of your cohort. Venue and timings are shared once your seat is confirmed.'],
-    ['Is the ₹50,000 fee per person?', 'Yes. The fee covers one participant and one build. If you\'re coming with colleagues or co-founders, each person books their own seat.'],
-    ['Do I need to know how to code?', 'No. In Session 4 you ship a real tool with Claude Code without writing the code yourself. If you can explain clearly what you want, you can build it.'],
-    ['What do I need to bring?', 'A laptop, a paid Claude plan (Pro or above), and one real problem from your work you\'d love to stop doing manually. We set up your account and lock your build together in Session 1.'],
-    ['How much time does it take each week?', 'Two sessions of 1 hour, plus some time between sessions to push your build forward. Most of the learning happens while you build.'],
-    ['Will I get notes after each session?', 'Yes. Every session\'s deck and notes are shared as PDFs, so you can revisit any step while you build.'],
-    ['What if I miss a session?', 'Use the session PDFs to catch up, and bring your questions to the next session\'s Q&A or the community channel. There\'s also buffer time before Demo Day with makeup slots.'],
-    ['Is this a basic AI course?', 'No. The basics are wrapped up by Session 3. Sessions 4 to 8 are advanced: shipping software, autonomous agents, automation, data pipelines and multi-agent systems.'],
-    ['How do I reserve my seat?', 'Tap any "Reserve your seat" button and fill in the short form. We\'ll reach out to confirm your seat and share the payment details.']
+    [`Who is this cohort for?`, `Founders, D2C brand owners, marketers, agency teams, creators and working professionals who want Claude doing real work for them, not just answering questions. You don't need a tech background.`],
+    [`Is it online or offline?`, `Fully online and live. You join every session from your laptop, wherever you are. Joining links and timings are shared once your seat is confirmed.`],
+    [`How much does it cost?`, `₹30,000 per person for the full cohort (regular price ₹40,000). The fee covers one participant. Coming with colleagues or co-founders? Each person books their own seat.`],
+    [`How do I reserve and pay?`, `Tap any "Reserve your seat" button and fill in the short form (about 2 minutes). Then pay securely on Razorpay. We confirm your seat on WhatsApp once the payment goes through.`],
+    [`Do I need to know how to code?`, `No. In Session 6 you put a real landing page live with Claude Code without writing the code yourself. If you can explain clearly what you want, you can build it.`],
+    [`What do I need?`, `A laptop, a steady internet connection and a paid Claude plan (Pro or above). Before the sessions that use them, we tell you which free accounts to set up, like GitHub, Vercel, Canva and ElevenLabs.`],
+    [`Will I have to spend money on ads?`, `Only if you choose to. In Session 8 every campaign is built paused, so nothing runs until you switch it on. If you want to test live, the homework suggests a small budget of your own, around ₹300–500 a day for 3 days.`],
+    [`What is Showcase Day?`, `Session 10. You submit the final project we give you, built with everything from Sessions 1 to 9, and present it live to the cohort and mentors for feedback.`],
+    [`Will I get notes after each session?`, `Yes. Every session's deck, notes and homework prompt kit are shared as PDFs, so you can go back to any step while you build.`],
+    [`What if I miss a session?`, `Catch up with that session's PDF and prompt kit, then bring your questions to the next session, the community channel or Session 5, the doubt-clearing checkpoint.`],
+    [`Is this a basic AI course?`, `It starts from zero and moves fast. The basics wrap up by Session 3. From Session 4 you're making Claude act for you: browsing, working in your apps, building a website, running ads and making content.`],
+    [`Why not just learn from YouTube?`, `You can learn the tools there. Here you get them in the right order, live help when something breaks, a prompt kit after every session and a finished project you present on Showcase Day.`]
   ];
   const plus = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>';
   document.getElementById('faqList').innerHTML = FAQS.map(([q, a]) => `
@@ -1169,8 +1631,8 @@
   /* ── Flying Claudes: drag them, throw them, tap to pop them ── */
   (function () {
     if (!CLAUDES || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const SVG = LOGOS.core[1][1]; // the Claude Code pixel mascot
-    const LINES = ['hire me', 'ship it!', 'catch me', 'pop me', 'i do the work', '30 days?', 'bonk'];
+    const SVG = (LOGOS.core.find(t => t[0] === 'Claude Code') || LOGOS.core[0])[1]; // the Claude Code pixel mascot
+    const LINES = ['hire me', 'ship it!', 'catch me', 'pop me', 'i do the work', 'cohort 02?', 'bonk'];
     const COLORS = ['#D97757', '#E8F048', '#7C3AED', '#F0F0F2'];
     const hud = document.getElementById('critterHud');
     const hudText = document.getElementById('hudText');

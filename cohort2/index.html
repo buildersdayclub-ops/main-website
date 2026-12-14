@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Claude Cohort 2 — Builders Day Club</title>
-<meta name="description" content="Claude Cohort 2 by Builders Day Club starts 11 Jan 2027. Live online every Wed and Thu, 3:30 to 5 PM IST: 8 sessions plus 2 doubt sessions, from AI basics to Claude Code, ads and content. ₹30,000.">
+<meta name="description" content="Claude Cohort 2 by Builders Day Club starts 11 Jan 2027. Live online every Wed and Thu, 3:30 to 5 PM IST: 8 sessions plus 2 doubt sessions, from AI basics to Claude Code, ads and content. ₹30,000, only 8 seats.">
 <!-- Unlisted page: keep it out of search engines -->
 <meta name="robots" content="noindex, nofollow">
 <meta name="theme-color" content="#0A0A0B">
 <meta property="og:title" content="Claude Cohort 2 — Builders Day Club">
-<meta property="og:description" content="Your next hire is Claude. Starts 11 Jan 2027: 8 live sessions + 2 doubt sessions, recorded, with community and offline meetups.">
+<meta property="og:description" content="Your next hire is Claude. Only 8 seats. Starts 11 Jan 2027: 8 live sessions + 2 doubt sessions, recorded, with community and offline meetups.">
 <meta property="og:image" content="/assets/logo.jpg">
 <link rel="icon" href="/assets/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -587,6 +587,44 @@
     .rs-nav .btn { padding: 0 16px; }
   }
 
+  /* ═════ 8 SEATS: seat strip, seat map, small-batch section ═════ */
+  .seats { display: inline-flex; align-items: center; gap: 12px; padding: 9px 16px 9px 12px; margin: -6px 0 26px; border: 1px solid rgba(232,240,72,0.35); border-radius: 12px; background: var(--yellow-soft); }
+  .seat-dots { display: flex; gap: 4px; flex-shrink: 0; }
+  .seat-dots i { width: 10px; height: 10px; border-radius: 2px; background: var(--yellow); box-shadow: 1px 1px 0 var(--purple); }
+  .seat-dots i.taken { background: transparent; border: 1.5px solid var(--border-light); box-shadow: none; }
+  .seat-text { font-size: 13.5px; color: var(--text); line-height: 1.35; }
+  .seat-text b { color: var(--yellow); font-weight: 700; }
+  .seat-text small { display: block; font-size: 12px; color: var(--muted); margin-top: 2px; }
+  .pc-left .seats { margin: 0 0 20px; }
+
+  .batch-card { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 56px; align-items: center; }
+  .batch-visual { background: var(--bg); border: 1px solid var(--border); border-radius: 20px; padding: 26px; box-shadow: 10px 10px 0 var(--purple); }
+  .batch-visual .pixel { display: block; font-size: 8px; color: var(--muted); margin-bottom: 16px; }
+  .seat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; padding: 18px; border-radius: 16px; background: var(--surface); border: 1px dashed var(--border-light); }
+  .seat { aspect-ratio: 1; border-radius: 12px; border: 2px solid var(--purple-2); background: #24104f; color: #ddd0ff; display: flex; align-items: center; justify-content: center; font-family: var(--font-pixel); font-size: 10px; }
+  .seat.you { background: var(--yellow); border-color: var(--yellow); color: var(--bg); box-shadow: 3px 3px 0 var(--purple); }
+  .seat.taken { background: var(--surface-3); border-color: var(--border-light); color: var(--faint); }
+  .seat-cap { margin-top: 16px; font-size: 13.5px; color: var(--muted); text-align: center; }
+  .seat-cap b { color: var(--text); }
+  .batch-points { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 28px; }
+  .batch-points li { padding: 16px 18px; border: 1px solid var(--border); border-radius: 14px; background: var(--bg); font-size: 13.5px; color: var(--muted); line-height: 1.55; }
+  .batch-points b { display: block; color: var(--text); font-size: 15px; margin-bottom: 4px; }
+
+  .mbar .m-top { display: block; font-size: 12px; color: var(--faint); line-height: 1.2; }
+  .mbar .m-top s { display: inline; }
+  .mbar .m-top b { color: var(--yellow); font-weight: 700; }
+
+  @media (max-width: 900px) {
+    .batch-card { grid-template-columns: 1fr; gap: 32px; }
+    .batch-visual { max-width: 420px; }
+  }
+  @media (max-width: 640px) {
+    .seats { display: flex; }
+    .batch-points { grid-template-columns: 1fr; gap: 10px; }
+    .batch-visual { padding: 18px; box-shadow: 6px 6px 0 var(--purple); }
+    .seat-grid { gap: 8px; padding: 12px; }
+  }
+
   /* ═════ RESPONSIVE ═════ */
   @media (max-width: 1080px) {
     .lanes { grid-template-columns: repeat(2, 1fr); }
@@ -680,7 +718,7 @@
 <div class="announce">
   <div class="wrap">
     <span class="pixel">cohort 02</span>
-    <p><b>Enrolments open</b> · starts 11 Jan 2027 · live online<span class="ann-more"> · every Wed &amp; Thu, 3:30–5:00 PM IST</span></p>
+    <p><b data-enrol-status>Enrolments open</b> · only 8 seats · starts 11 Jan 2027<span class="ann-more"> · live online, every Wed &amp; Thu, 3:30–5:00 PM IST</span></p>
     <a class="js-enroll" href="#pricing">Reserve your seat →</a>
   </div>
 </div>
@@ -725,6 +763,10 @@
         <span class="now">₹30,000</span>
         <span class="per">per person</span>
         <span class="save">save ₹10k</span>
+      </div>
+      <div class="seats" data-seats>
+        <span class="seat-dots" aria-hidden="true"></span>
+        <span class="seat-text">Only <b>8 seats</b> in this batch<small>Small on purpose, so every build gets seen.</small></span>
       </div>
       <div class="hero-ctas">
         <a class="btn btn-yellow js-enroll" href="#pricing">Reserve your seat →</a>
@@ -857,8 +899,35 @@
   </div>
 </section>
 
+<!-- ═══════════ WHY ONLY 8 SEATS ═══════════ -->
+<section class="alt" id="batch">
+  <div class="wrap">
+    <div class="batch-card">
+      <div class="batch-visual reveal" aria-hidden="true">
+        <span class="pixel">cohort 02 · seating plan</span>
+        <div class="seat-grid" id="seatGrid">
+          <span class="seat you">you</span><span class="seat">02</span><span class="seat">03</span><span class="seat">04</span>
+          <span class="seat">05</span><span class="seat">06</span><span class="seat">07</span><span class="seat">08</span>
+        </div>
+        <p class="seat-cap"><b>8 builders.</b> Every build seen.</p>
+      </div>
+      <div class="batch-copy">
+        <span class="pixel tag reveal">// why only 8 seats</span>
+        <h2 class="h2 reveal">Only 8 seats.<br>So <em>every build gets seen.</em></h2>
+        <p class="lead reveal">We keep Cohort 02 small on purpose. In a batch of 8, the mentors get to know your brand, your build and exactly where you're stuck, and help you from there.</p>
+        <ul class="batch-points">
+          <li class="reveal"><b>Feedback on your build</b>Your own work gets reviewed, not a generic example.</li>
+          <li class="reveal"><b>Time for every question</b>No long queue in the chat. There's room for you in every session.</li>
+          <li class="reveal"><b>Doubt sessions built around you</b>We plan both around what the 8 of you are actually building.</li>
+          <li class="reveal"><b>A batch you'll actually know</b>Seven other builders to learn with, share wins with and meet offline.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- ═══════════ EIGHT BUILDS, ONE SHOWCASE ═══════════ -->
-<section class="alt" id="builds">
+<section id="builds">
   <div class="wrap">
     <span class="pixel tag reveal">// eight builds, one showcase</span>
     <h2 class="h2 reveal">Eight real builds.<br><em>One showcase.</em> Zero toy exercises.</h2>
@@ -927,12 +996,13 @@
       <div class="vs-row"><span>When it breaks</span><span>Stuck for days on one error</span><span>Fixed live, in 2 doubt sessions or in the community</span></div>
       <div class="vs-row"><span>Homework</span><span>Notes you never open again</span><span>A copy-paste prompt kit after every session</span></div>
       <div class="vs-row"><span>Momentum</span><span>Quit by week two</span><span>A batch that keeps you building</span></div>
+      <div class="vs-row"><span>Attention</span><span>Nobody looks at your work</span><span>One of only 8, so your build gets real feedback</span></div>
       <div class="vs-row"><span>Missed a class</span><span>Gone for good</span><span>Every session recorded, so you can catch up</span></div>
       <div class="vs-row"><span>People</span><span>Just you and a screen</span><span>An online community plus offline meetups</span></div>
       <div class="vs-row"><span>The result</span><span>Tools you tried once</span><span>A finished project, shown on Showcase Day</span></div>
     </div>
     <div class="cta-band reveal">
-      <div><span class="pixel">// ready to build?</span><p>Cohort 02 · starts 11 Jan 2027 · Wed &amp; Thu, 3:30 PM · ₹30,000</p></div>
+      <div><span class="pixel">// ready to build?</span><p>Cohort 02 · only 8 seats · starts 11 Jan 2027 · ₹30,000</p></div>
       <a class="btn btn-yellow js-enroll" href="#pricing">Reserve your seat →</a>
     </div>
   </div>
@@ -947,7 +1017,7 @@
     <div class="get-grid">
       <div class="get-img reveal">
         <img src="https://images.unsplash.com/photo-1653923787829-bfdebad30bb6?w=1200&q=78&auto=format&fit=crop" alt="Two people building on their laptops" loading="lazy">
-        <span class="badge">live · online · recorded</span>
+        <span class="badge">8 seats · live · recorded</span>
       </div>
       <div class="gets">
         <div class="get reveal"><div class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="13" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div><h3>8 live online sessions</h3><p>90 minutes each, every Wednesday and Thursday at 3:30 PM IST.</p></div>
@@ -1000,7 +1070,7 @@
   <div class="wrap">
     <div class="center">
       <span class="pixel tag reveal">// reserve your seat</span>
-      <h2 class="h2 reveal">One seat. Five weeks.<br><em>One price.</em></h2>
+      <h2 class="h2 reveal">8 seats. Five weeks.<br><em>One price.</em></h2>
     </div>
     <div class="price-card reveal">
       <div class="pc-left">
@@ -1012,6 +1082,10 @@
         <div class="pc-now"><b>₹30,000</b><span>/ person</span></div>
         <p class="pc-single">The fee covers one participant. Coming with your team? Each person books their own seat.</p>
         <span class="save">you save ₹10,000</span>
+        <div class="seats" data-seats>
+          <span class="seat-dots" aria-hidden="true"></span>
+          <span class="seat-text">Only <b>8 seats</b> in this batch<small>Small on purpose, so every build gets seen.</small></span>
+        </div>
         <a class="btn btn-yellow js-enroll" href="#pricing">Reserve your seat →</a>
         <p class="pc-note">Starts 11 Jan 2027 · Wed &amp; Thu, 3:30–5:00 PM IST. Two steps: fill in a short form, then pay securely on Razorpay. Bring a laptop and a paid Claude plan (Pro or above).</p>
         <a class="pay-direct" data-pay-link href="#pricing" target="_blank" rel="noopener">Already filled in the form? Pay here →</a>
@@ -1019,6 +1093,7 @@
       <div class="pc-right">
         <h4>Everything that's included</h4>
         <ul class="pc-list">
+          <li>A small batch: only 8 seats</li>
           <li>8 live online sessions, 90 minutes each</li>
           <li>2 doubt-clearing sessions</li>
           <li>Recordings of every session</li>
@@ -1050,7 +1125,7 @@
     <img class="logo-big reveal" src="/assets/logo.jpg" alt="Builders Day Club logo">
     <span class="pixel tag reveal">// ready to build?</span>
     <h2 class="reveal">Your AI team is <em>waiting.</em></h2>
-    <p class="lead reveal">Cohort 02 starts 11 Jan 2027 · live online · ₹30,000 per person (regular ₹40,000).</p>
+    <p class="lead reveal">Cohort 02 starts 11 Jan 2027 · only 8 seats · ₹30,000 per person (regular ₹40,000).</p>
     <a class="btn btn-yellow js-enroll reveal" href="#pricing">Reserve your seat →</a>
   </div>
 </section>
@@ -1080,8 +1155,8 @@
     <div class="rs-body">
       <form id="rsForm" novalidate>
         <h3 id="rsTitle">Reserve your <em>seat.</em></h3>
-        <p class="rs-sub">Three quick steps, about 2 minutes, so we know who's joining. Then you pay on Razorpay to lock your seat in Cohort 02.</p>
-        <div class="rs-price"><s>₹40,000</s><b>₹30,000</b> per person · starts 11 Jan 2027</div>
+        <p class="rs-sub" id="rsSub">Three quick steps, about 2 minutes. With only 8 seats, we read every form. Then you pay on Razorpay to lock your seat in Cohort 02.</p>
+        <div class="rs-price"><s>₹40,000</s><b>₹30,000</b> per person · only 8 seats</div>
         <div class="rs-steps" id="rsSteps" aria-hidden="true"><span class="on">1 · You</span><span>2 · Your work</span><span>3 · You &amp; AI</span></div>
 
         <fieldset class="rs-step">
@@ -1202,10 +1277,10 @@
       </form>
       <div class="rs-done" id="rsDone">
         <div class="rs-check">✓</div>
-        <h3>Almost there, <em id="rsDoneName"></em>.</h3>
-        <p>Your details are in. Now pay <b>₹30,000</b> on Razorpay to lock your seat in Cohort 02. We'll confirm on WhatsApp once the payment goes through.</p>
+        <h3 id="rsDoneH">Almost there, <em id="rsDoneName"></em>.</h3>
+        <p id="rsDoneP">Your details are in. Now pay <b>₹30,000</b> on Razorpay to lock your seat in Cohort 02. We'll confirm on WhatsApp once the payment goes through.</p>
         <a class="btn btn-yellow" id="rsPay" data-pay-link href="#pricing" target="_blank" rel="noopener">Pay ₹30,000 on Razorpay →</a>
-        <p class="rs-note">The payment page opens in a new tab.</p>
+        <p class="rs-note" id="rsPayNote">The payment page opens in a new tab.</p>
         <button type="button" class="btn btn-ghost" id="rsDoneClose">Back to the page</button>
       </div>
     </div>
@@ -1216,7 +1291,7 @@
 
 <!-- Mobile sticky enrol bar -->
 <div class="mbar" id="mbar">
-  <div class="p"><s>₹40,000</s><strong>₹30,000</strong> <small>/ person</small></div>
+  <div class="p"><span class="m-top"><s>₹40,000</s> · <b>only 8 seats</b></span><strong>₹30,000</strong> <small>/ person</small></div>
   <a class="btn btn-yellow btn-sm js-enroll" href="#pricing">Reserve seat →</a>
 </div>
 
@@ -1229,6 +1304,11 @@
      PARTNER_BADGE_IMG — the official Claude Startups partner badge, if you
                          have one (e.g. '/assets/claude-startups-partner.png').
                          Leave '' to show the Claude mark instead.
+     SEATS_TOTAL       — seats in this batch.
+     SEATS_TAKEN       — change this as people pay (e.g. 3). The seat strips
+                         then say "Only 5 of 8 seats left". At 8, the page
+                         switches to a waitlist: no payment button, and form
+                         entries are marked "Waitlist: yes".
      CLAUDES           — how many flying Claudes appear (0 turns them off).
      Prices, dates and timings are written in the page itself: search for
      ₹30,000, ₹40,000, 11 Jan 2027 and 3:30.
@@ -1239,11 +1319,35 @@
   const COHORT_NAME       = 'Claude Cohort 2';
   const PAY_URL           = 'https://pages.razorpay.com/Cohort2';
   const PARTNER_BADGE_IMG = '';
+  const SEATS_TOTAL       = 8;
+  const SEATS_TAKEN       = 0;
   const CLAUDES           = 4;
 
   document.title = COHORT_NAME + ' — Builders Day Club';
   document.querySelectorAll('[data-cohort-name]').forEach(el => el.textContent = COHORT_NAME.toLowerCase());
   document.querySelectorAll('[data-pay-link]').forEach(a => a.setAttribute('href', PAY_URL));
+
+  /* ── Seats: strips, seating plan and the full-batch waitlist ── */
+  const SEATS_LEFT = Math.max(0, SEATS_TOTAL - SEATS_TAKEN);
+  const FULL = SEATS_LEFT === 0;
+  const SEAT_NOTE = '<small>Small on purpose, so every build gets seen.</small>';
+  document.querySelectorAll('[data-seats]').forEach(el => {
+    el.querySelector('.seat-dots').innerHTML = Array.from({ length: SEATS_TOTAL }, (_, i) => `<i${i < SEATS_TAKEN ? ' class="taken"' : ''}></i>`).join('');
+    el.querySelector('.seat-text').innerHTML = FULL
+      ? `<b>All ${SEATS_TOTAL} seats are taken.</b><small>Fill in the form to join the waitlist.</small>`
+      : SEATS_TAKEN > 0
+        ? `Only <b>${SEATS_LEFT} of ${SEATS_TOTAL} seats</b> left${SEAT_NOTE}`
+        : `Only <b>${SEATS_TOTAL} seats</b> in this batch${SEAT_NOTE}`;
+  });
+  const seatGrid = document.getElementById('seatGrid');
+  if (seatGrid) seatGrid.innerHTML = Array.from({ length: SEATS_TOTAL }, (_, i) =>
+      i < SEATS_TAKEN ? '<span class="seat taken">✓</span>'
+    : i === SEATS_TAKEN ? '<span class="seat you">you</span>'
+    : `<span class="seat">${String(i + 1).padStart(2, '0')}</span>`).join('');
+  if (FULL) {
+    document.querySelectorAll('[data-enrol-status]').forEach(el => el.textContent = 'Batch full · waitlist open');
+    document.querySelectorAll('.pay-direct').forEach(el => { el.hidden = true; });
+  }
 
   /* ── Reserve-seat form: 3 short steps, then Razorpay ── */
   (function () {
@@ -1255,6 +1359,10 @@
     const steps = [...form.querySelectorAll('.rs-step')];
     const marks = [...document.querySelectorAll('#rsSteps span')];
     const backBtn = $('rsBack'), nextBtn = $('rsNext'), submit = $('rsSubmit');
+    if (FULL) {
+      $('rsSub').textContent = `All ${SEATS_TOTAL} seats in Cohort 02 are taken. Fill this in to join the waitlist, and we'll message you if a seat opens up.`;
+      submit.textContent = 'Join the waitlist →';
+    }
     const SUBMIT_TEXT = submit.textContent;
     let step = 0, lastFocus = null;
 
@@ -1275,7 +1383,7 @@
       overlay.classList.add('open');
       document.body.classList.add('rs-lock');
       setTimeout(() => {
-        const target = done.style.display === 'block' ? $('rsPay') : steps[step].querySelector('input, select, textarea');
+        const target = done.style.display === 'block' ? $(FULL ? 'rsDoneClose' : 'rsPay') : steps[step].querySelector('input, select, textarea');
         if (target) target.focus();
       }, 60);
     }
@@ -1351,7 +1459,7 @@
         ['Ad spend / month', val('adspend')], ['Website / page', val('site')],
         ['AI use', val('aiuse')], ['Claude plan', val('plan')], ['Tech comfort', val('tech')],
         ['Interested in', picked('interests').join(', ')], ['Heard from', val('source')],
-        ['Joins live', val('attend')], ['Profile', val('handle')]
+        ['Joins live', val('attend')], ['Profile', val('handle')], ['Waitlist', FULL ? 'yes' : '']
       ].filter(([, v]) => v).map(([k, v]) => k + ': ' + v).join('\n');
 
       submit.disabled = true; submit.textContent = 'Sending…';
@@ -1374,10 +1482,16 @@
                         : 'Something went wrong. Please try again, or DM us on Instagram.');
         }
         $('rsDoneName').textContent = name.split(' ')[0];
+        if (FULL) {
+          $('rsDoneH').firstChild.textContent = "You're on the waitlist, ";
+          $('rsDoneP').textContent = `All ${SEATS_TOTAL} seats are taken right now. We'll message you on WhatsApp if a seat opens up or when the next batch is announced.`;
+          $('rsPay').hidden = true;
+          $('rsPayNote').hidden = true;
+        }
         form.style.display = 'none';
         done.style.display = 'block';
         box.scrollTop = 0;
-        $('rsPay').focus();
+        $(FULL ? 'rsDoneClose' : 'rsPay').focus();
       } catch (err) {
         fail(err.message || 'Something went wrong. Please try again.');
       } finally {
@@ -1556,6 +1670,7 @@
   /* ── FAQ ── */
   const FAQS = [
     [`Who is this cohort for?`, `Founders, D2C brand owners, marketers, agency teams, creators and working professionals who want Claude doing real work for them, not just answering questions. You don't need a tech background.`],
+    [`Why only 8 seats?`, `We keep Cohort 02 small on purpose. With 8 people, the mentors get to know your brand and your build, every question gets answered, and the doubt sessions are planned around what you're actually building. Once the 8 seats are taken, this batch is full.`],
     [`Is it online or offline?`, `Live online, so you join from your laptop wherever you are. Every session is recorded, and we also host offline meetups for the cohort. Joining links are shared once your seat is confirmed.`],
     [`When does it start, and what are the timings?`, `Cohort 02 starts 11 Jan 2027. There are 8 live sessions and 2 doubt-clearing sessions, every Wednesday and Thursday from 3:30 to 5:00 PM IST (90 minutes each), over 5 weeks. Plan for some homework time between sessions too.`],
     [`How much does it cost?`, `₹30,000 per person for the full cohort (regular price ₹40,000). The fee covers one participant. Coming with colleagues or co-founders? Each person books their own seat.`],

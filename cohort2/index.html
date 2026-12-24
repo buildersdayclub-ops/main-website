@@ -310,35 +310,6 @@
   .gallery figure:hover img { transform: scale(1.06); }
   .gallery figcaption { position: absolute; left: 8px; bottom: 8px; font-family: var(--font-pixel); font-size: 7px; color: var(--yellow); background: rgba(10,10,11,0.85); padding: 6px 8px; border-radius: 6px; }
 
-  <!-- ═══════════ COHORT 1 STORY ═══════════ -->
-<section class="alt story" id="story">
-  <style>
-    .story .win { margin: 40px auto 0; max-width: 960px; }
-    .story-media { position: relative; aspect-ratio: 16/9; background: #0A0A0B; }
-    .story-media video { display: block; width: 100%; height: 100%; }
-    .story-play { position: absolute; left: 24px; bottom: 24px; }
-    @media (max-width: 640px) {
-      .story .win { margin-top: 28px; }
-      .story-play { left: 12px; bottom: 12px; min-height: 44px; padding: 0 18px; font-size: 13px; }
-    }
-  </style>
-  <div class="wrap">
-    <div class="center">
-      <span class="pixel tag reveal">// from cohort 1</span>
-      <h2 class="h2 reveal">"It was very much <em>worth it."</em></h2>
-      <p class="lead reveal">Vipul Goyal has spent 15 years in textiles. In Cohort 1 he built Orbyt, a new pouch brand, from logo to performance marketing, with Claude.</p>
-    </div>
-    <div class="win reveal">
-      <div class="win-bar"><i></i><i></i><i></i><span class="pixel">vipul_cohort_01.mp4</span></div>
-      <div class="story-media">
-        <video poster="/assets/vipul-cohort1-cover.jpg" preload="none" playsinline aria-label="Vipul Goyal on Builders Day Club Cohort 1">
-          <source src="/assets/vipul-cohort1.mp4" type="video/mp4">
-        </video>
-        <button class="btn btn-yellow story-play" type="button" onclick="var v=this.previousElementSibling;v.controls=true;v.play();this.remove();">&#9654;&#xFE0E; Watch Vipul's story (2 min)</button>
-      </div>
-    </div>
-  </div>
-</section>
   /* ═════ PRICING ═════ */
   .pricing::before { content: ''; position: absolute; top: 50%; left: 50%; width: 820px; height: 820px; max-width: 100vw; transform: translate(-50%,-50%); background: radial-gradient(circle, rgba(91,33,230,0.2) 0%, transparent 65%); pointer-events: none; }
   .pricing .wrap { position: relative; }
@@ -1089,6 +1060,36 @@
           <figure><img src="https://images.unsplash.com/flagged/photo-1576485436509-a7d286952b65?w=700&q=78&auto=format&fit=crop" alt="A hands-on session with professionals around a table" loading="lazy"><figcaption>ship together</figcaption></figure>
           <figure><img src="https://images.unsplash.com/photo-1577962917302-cd874c4e31d2?w=700&q=78&auto=format&fit=crop" alt="A team session with a presenter" loading="lazy"><figcaption>learn together</figcaption></figure>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════ COHORT 1 STORY ═══════════ -->
+<section class="alt story" id="story">
+  <style>
+    .story .win { margin: 40px auto 0; max-width: 960px; }
+    .story-media { position: relative; aspect-ratio: 16/9; background: #0A0A0B; }
+    .story-media video { display: block; width: 100%; height: 100%; }
+    .story-play { position: absolute; left: 24px; bottom: 24px; }
+    @media (max-width: 640px) {
+      .story .win { margin-top: 28px; }
+      .story-play { left: 12px; bottom: 12px; min-height: 44px; padding: 0 18px; font-size: 13px; }
+    }
+  </style>
+  <div class="wrap">
+    <div class="center">
+      <span class="pixel tag reveal">// from cohort 1</span>
+      <h2 class="h2 reveal">"It was very much <em>worth it."</em></h2>
+      <p class="lead reveal">Vipul Goyal has spent 15 years in textiles. In Cohort 1 he built Orbyt, a new pouch brand, from logo to performance marketing, with Claude.</p>
+    </div>
+    <div class="win reveal">
+      <div class="win-bar"><i></i><i></i><i></i><span class="pixel">vipul_cohort_01.mp4</span></div>
+      <div class="story-media">
+        <video poster="/assets/vipul-cohort1-cover.jpg" preload="none" playsinline aria-label="Vipul Goyal on Builders Day Club Cohort 1">
+          <source src="/assets/vipul-cohort1.mp4" type="video/mp4">
+        </video>
+        <button class="btn btn-yellow story-play" type="button" onclick="var v=this.previousElementSibling;v.controls=true;v.play();this.remove();">&#9654;&#xFE0E; Watch Vipul's story (2 min)</button>
       </div>
     </div>
   </div>
